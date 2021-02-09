@@ -1,10 +1,9 @@
 # USER STORIES
 
 
-* En tant qu’utilisateur, j’aimerais que les parents puissent se connecter sur leur espace personnel afin de consulter la fiche journalière de leurs enfants.(s3)
-
-* En tant qu’utilisateur, j’aimerais que chaque parent puisse s’inscrire afin d’avoir son espace personnel .(s1)
-* En tant qu’utilisateur j’aimerais que chaque parent reçoive un mail  afin de confirmer son inscription .(s2)
+* En tant qu’utilisateur, j’aimerais que chaque parent puisse s’inscrire afin d’avoir son espace personnel .
+* En tant qu’utilisateur j’aimerais que chaque parent reçoive un mail  afin de confirmer son inscription .
+* En tant qu’utilisateur, j’aimerais que les parents puissent se connecter sur leur espace personnel afin de consulter la fiche journalière de leurs enfants.
 * En tant qu’utilisateur, j’aimerais avoir un espace pour les accueillantes afin qu’elles mettre à jour les données concernant les enfants
 
 * En tant qu’utilisateur, j’ai besoin d’un espace administrateur afin de pouvoir gérer le contenu du site.
