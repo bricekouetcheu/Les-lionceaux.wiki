@@ -1,16 +1,19 @@
 # USER STORIES
 
 
-* En tant que parent, j’aimerai pouvoir me connecter afin de consulter la fiche hebdomadaire  de mon enfants.
-* En tant que parent, j’aimerais pouvoir me connecter afin de consulter l’agenda et enregistrer mes permanences pour  mon enfant.
-* En tant que parent, j’aimerais me connecter afin de consulter la galerie photo et pouvoir télécharger les photos de mon enfant.
-* En tant qu’accueillante , j’aimerai avoir un espace personnel afin de mettre à jour la fiche hebdomadaire de l’enfant.
-* En tant que directrice j’aimerai me connecter afin de pouvoir gérer le contenu du site.
+* En tant que visiteur, j’aimerais voir les avis et les témoignages des parents afin de juger si le cadre est propice ou non pour mon enfant. (US1)
+* En tant que visiteur , j’aimerais pouvoir me pré-inscrire afin de savoir s’il y a une place disponible. (US2)
+* En tant que visiteur , j’aimerais recevoir un email de confirmation  afin de savoir si ma pré-inscription a été validée(US3)
+* En tant que visiteur après avoir effectué l’inscription sur papier , j’aimerais  recevoir  un email de confirmation afin de savoir si mon inscription est en ordre.(US4)
 
-* En tant que directrice , j’aimerai pouvoir déposer une galerie photos afin de présenter nos activités.
-* En tant que directrice, j’aimerai  avoir un agenda qui me récapituler les activités futures.
-* En tant que directrice, j’aimerai  mettre à disposition des parents un blog afin de leur fournir des conseils sur l’enfance ainsi que les éphémérides.
-* En tant que visiteur, j’aimerai avoir les avis et les témoignages des parents afin de juger si le cadre est propice ou non pour mon enfant.
-* En tant que visiteur, j’aimerai pouvoir me pré-inscrire afin d’avoir une place pour mon enfant.
-* En tant que visiteur, j'aimerai pouvoir recevoir un mail  afin de confirmer mon inscription.
+* En tant que directrice, j’aimerais me connecter afin de pouvoir gérer le contenu du site. (US5)
+* En tant que directrice , j’aimerais gérer une galerie photos afin de présenter nos activités.. (US6)
+* En tant que directrice, j’aimerais gérer un agenda afin de planifier les activités futures.. (US7)
+* En tant que directrice, j’aimerais  mettre à disposition des parents un blog afin de leur fournir des conseils sur l’enfance ainsi que les éphémérides.. (US8)
+
+* En tant que parent, j’aimerais  consulter la fiche hebdomadaire de mon enfant afin d’avoir un suivi  de ses activités.. (US9)
+* En tant que parent, j’aimerais consulter l’agenda  afin d’ enregistrer mes permanences pour mon enfant.. (US10)
+* En tant que parent, j’aimerais  consulter la galerie photo  afin de sauvegarder les photos souvenir de mon enfant.. (US11)
+* En tant qu’accueillante , j’aimerais me connecter  afin de mettre à jour la fiche hebdomadaire de l’enfant.. (US12)
+
  
