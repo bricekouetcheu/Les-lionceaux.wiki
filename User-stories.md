@@ -1,11 +1,11 @@
 # USER STORIES
 
 
-* En tant que parent, j’aimerai pouvoir me connecter sur mon espace personnel afin de consulter la fiche hebdomadaire  de mon enfants.
-* En tant que parent, j’aimerais pouvoir me connecter sur mon espace personnel afin de consulter l’agenda et enregistrer mes permanences pour  mon enfant.
-* En tant que parent, j’aimerais me connecter sur mon espace personnel afin de consulter la galerie photo et pouvoir télécharger les photos de mon enfant.
+* En tant que parent, j’aimerai pouvoir me connecter afin de consulter la fiche hebdomadaire  de mon enfants.
+* En tant que parent, j’aimerais pouvoir me connecter afin de consulter l’agenda et enregistrer mes permanences pour  mon enfant.
+* En tant que parent, j’aimerais me connecter afin de consulter la galerie photo et pouvoir télécharger les photos de mon enfant.
 * En tant qu’accueillante , j’aimerai avoir un espace personnel afin de mettre à jour la fiche hebdomadaire de l’enfant.
-* En tant que directrice j’aimerai avoir un espace administrateur afin de pouvoir gérer le contenu du site.
+* En tant que directrice j’aimerai me connecter afin de pouvoir gérer le contenu du site.
 
 * En tant que directrice , j’aimerai pouvoir déposer une galerie photos afin de présenter nos activités.
 * En tant que directrice, j’aimerai  avoir un agenda qui me récapituler les activités futures.
