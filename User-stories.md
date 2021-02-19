@@ -11,8 +11,8 @@
 * En tant que directrice, j’aimerais gérer un agenda afin de planifier les activités futures.. (US7)
 * En tant que directrice, j’aimerais  mettre à disposition des parents un blog afin de leur fournir des conseils sur l’enfance ainsi que les éphémérides.. (US8)
 
-* En tant que parent, j’aimerais  consulter la fiche hebdomadaire de mon enfant afin d’avoir un suivi  de ses activités.. (US9)
-* En tant que parent, j’aimerais consulter l’agenda  afin d’ enregistrer mes permanences pour mon enfant.. (US10)
+* En tant que parent, j’aimerais  consulter la fiche hebdomadaire de mon enfant afin d’avoir un suivi  de ses activités. (US9)
+* En tant qu’accueillante , j’aimerais accéder aux fiches hebdomadaires des enfants  afin de les mettre à jour (US10)
 * En tant que parent, j’aimerais  consulter la galerie photo  afin de sauvegarder les photos souvenir de mon enfant.. (US11)
 * En tant qu’accueillante , j’aimerais me connecter  afin de mettre à jour la fiche hebdomadaire de l’enfant.. (US12)
 
