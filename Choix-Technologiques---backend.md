@@ -25,24 +25,6 @@ Le template est un fichier HTML récupéré par la vue et envoyé au visiteur av
 
 ![MVT](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/Capture5.PNG)
 
-## Base de données( 4.3)
-Pour le choix du sgbd, nous avons décidé de travailler avec sqlite.
-En effet SQLite est un système de base de données qui a la particularité de fonctionner sans serveur. 
-On peut l'utiliser avec beaucoup de langages : PHP, Python, C# (.NET), Java, C/C++, Delphi, Ruby…
 
-Il est très léger et rapide à mettre en place
-- on peut s'en servir aussi bien pour stocker des données dans une vraie base de données  que sur une application pour smartphone (iPhone ou Android), pour une application Windows, ou sur un serveur web.
-Django prend en charge les versions 3.8.3 et plus récentes de SQLite.
-
-## Frontend  (5.1)
-
-Pour ce projet, le choix de la technologie frontend se porte sur Bootstrap qui est un framework CSS;c’est donc un ensemble de fichiers CSS et JavaScript fonctionnant ensemble.Il utilise également les librairies externes comme Jquery
-
-Nous l’avons choisi pour :
-
-* le gain de temps ce qui limite  concrètement à écrire tout son code soi-même. 
-* 100 % responsive (s'adapte à la taille de l'écran, que ce soit tablette, ordinateur, smartphone, etc.)
-* sa compatibilité sur tous les navigateurs.
-* sa sécurité  de part son appartenance à la grande société  Twitter
 
 
