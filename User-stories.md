@@ -10,6 +10,7 @@
 * En tant que directrice , j’aimerais gérer une galerie photos afin de présenter nos activités.. (US6)
 * En tant que directrice, j’aimerais gérer un agenda afin de planifier les activités futures.. (US7)
 * En tant que directrice, j’aimerais  mettre à disposition des parents un blog afin de leur fournir des conseils sur l’enfance ainsi que les éphémérides.. (US8)
+* En tant que directrice j'aimerai que site soit multilingue afin que tous les parents aient la possibilité de se retrouver
 
 * En tant que parent, j’aimerais  consulter la fiche hebdomadaire de mon enfant afin d’avoir un suivi  de ses activités. (US9)
 * En tant que parent, j’aimerais consulter l’agenda  afin d’ enregistrer mes permanences pour mon enfant.. (US10)
