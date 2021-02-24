@@ -4,7 +4,7 @@ Nous avons décidé pour notre projet d’utiliser le framework django .
 Django est un framework open source  utilisé pour le développement web et basé sur le langage de programmation python.Il est le framework le plus utilisé de la communauté  python. comme avantages nous pouvons citer:
 
 ### Mapping relationnel-objet (ORM):
-qui permet de definir un modèle de données entièrement en Python et permet egalement de disposer directement d'une riche API dynamique d'accès à la base de données, mais vousaussi qui offre la possibilité d’ écrire les requêtes en SQL si vous en ressentez le besoin.
+qui permet de definir un modèle de données entièrement en Python et permet egalement de disposer directement d'une riche API dynamique d'accès à la base de données, mais aussi qui offre la possibilité d’ écrire les requêtes en SQL si vous en ressentez le besoin.
 ### Interface d'administration automatisée :
 qui permet d'ajouter et de modifier le contenu.Sur  Django, il se fait automatiquement, et  prêt pour la production.
 ### Système de template :
