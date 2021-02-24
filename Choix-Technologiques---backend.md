@@ -1,6 +1,6 @@
 ## Backend (4.1a)
 
-Nous avons décidé pour notre projet d’utiliser le framework django .
+Nous avons décidé pour notre projet d’utiliser le framework Django.
 Django est un framework open source  utilisé pour le développement web et basé sur le langage de programmation python.Il est le framework le plus utilisé de la communauté  python. comme avantages nous pouvons citer:
 
 ### Mapping relationnel-objet (ORM):
