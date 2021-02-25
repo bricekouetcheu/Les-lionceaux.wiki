@@ -1,1 +1,1 @@
-[maquette](https://github.com/bricekouetcheu/Les-lionceaux/tree/joel/maquettes)
+[Accueillante](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Accueillante.JPG)
