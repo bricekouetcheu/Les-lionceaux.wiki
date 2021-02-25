@@ -17,5 +17,6 @@
 * En tant que parent, j’aimerais  consulter la galerie photo  afin de sauvegarder les photos souvenir de mon enfant.. (US11)
 
 * En tant qu’accueillante , j’aimerais accéder aux fiches hebdomadaires des enfants  afin de les mettre à jour (US12)
+* En tant que directrice j'aimerai que le site soit multilingue afin d'aider les parents non francophones
 
  
