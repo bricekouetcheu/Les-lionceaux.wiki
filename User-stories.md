@@ -15,7 +15,8 @@ La directrice qui représente la crèche. Elle dispose de tous les privilèges
 * En tant que visiteur , j’aimerais recevoir un email de confirmation  afin de savoir si ma pré-inscription a été validée(US3)
 * En tant que visiteur après avoir effectué l’inscription sur papier , j’aimerais  recevoir  un email de confirmation afin de savoir si mon inscription est en ordre.(US8)
 * En tant que visiteur, j’aimerais voir les avis et les témoignages afin de juger la qualité des services rendus (US13)
-*En tant que visiteur, j'aimerais voir une présentation de la crèche afin de décider si le cadre est propice ou non pour mon enfant(US1)
+
+* En tant que visiteur, j'aimerais voir une présentation de la crèche afin de décider si le cadre est propice ou non pour mon enfant(US1)
 
 ### Les parents
 
