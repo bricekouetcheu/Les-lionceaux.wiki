@@ -3,7 +3,7 @@
 
 ***
 
-![Activité](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Activit%C3%A92.JPG)
+![Activité](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Activit%C3%A93.JPG)
 
 ***
 
