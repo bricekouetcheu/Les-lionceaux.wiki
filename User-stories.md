@@ -36,7 +36,7 @@ La directrice qui représente la crèche. Elle dispose de tous les privilèges
 * En tant que directrice , j’aimerais gérer une galerie photos afin de présenter nos activités.. (US3)
 * En tant que directrice, j’aimerais gérer un agenda afin de planifier les activités futures.. (US)
 * En tant que directrice, j’aimerais  mettre à disposition des parents un blog afin de leur fournir des conseils sur l’enfance ainsi que les éphémérides.. (US4)
-* En tant que directrice j'aimerai que le site soit multilingue afin d'aider les parents non francophones(US14)
+* En tant que directrice j'aimerais que le site soit multilingue afin d'aider les parents non francophones(US14)
 
 
  
