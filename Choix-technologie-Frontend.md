@@ -36,4 +36,4 @@ Pour contourner ce problème, nous installerons la dernière version de Angular 
 
 
 ## Structure du projet 
-
+![cp1](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/images/cp1.PNG)
