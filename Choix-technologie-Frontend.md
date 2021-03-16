@@ -29,4 +29,4 @@ par contre l'un des plus gros inconvénient de reactJS est qu'il ne dispose pas 
 
 
 ## Structure du projet 
-![cp5](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/images/cp5.PNG)
+https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/img/schema%20react.PNG
