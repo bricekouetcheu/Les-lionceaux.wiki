@@ -11,39 +11,18 @@ est une librairie JavaScript qui a fait ses preuves sur Facebook, Instagram et d
 3. Vue.js 
 Direct et simple d’utilisation, Vue.js est parfait pour les débutants qui souhaitent apprendre le développement des applications web de façon intéressante.
 
-Ce pendant pour le développement Frontend de notre application web, nous avons décidé d'utiliser Angular. 
+Cependant pour le développement Frontend de notre application web, nous avons décidé d'utiliser ReactJS pour plusieurs raisons. 
 
-AngularJS est un Framework JavaScript qui peut être ajouté à une page HTML avec une balise <script>.Il a été conçu pour aider dans le développement du Frontend des application web.
-* Il permet de faire des applications d'une seule page (qui est le cas pour notre application web)
-      
-* il est utilisable sur toutes les plateformes (Windows, Mac, Linux) ce qui permettra à tous les membres du groupes de travailler sans se faire de soucis.
-     
-* il dispose des tests unitaires prêt à l'emploi ce qui nous permettra de gagner en temps lors des tests.
+* il possède un Haut niveau de flexibilité et de réactivité  maximum.
+
+* il possède DOM virtuel (modèle d'objet de document) qui permet d'organiser des documents au format HTML, XHTML ou XML dans un arbre à partir duquel est mieux accepté par les navigateurs Web tout en analysant différents éléments de l'application Web.
  
-* il a une documentation très riche ce qui nous permettra de très rapidement étudier le Framework et de pouvoir résoudre au plus vite si besoin est les problèmes rencontrés au cours de la réalisation de notre projet.
+* Librairie JavaScript 100% open source qui reçoit beaucoup de mises à jour et d'améliorations quotidiennes en fonction des contributions des développeurs du monde entier.
 
-* il dispose de bibliothèques qui nous serons utiles dans la réalisation de notre projet comme :
-	    
-   * _ngx-translate_ qui nous permettra de gérer le coté multilingue de notre application web
+par contre l'un des plus gros inconvénient de reactJS est qu'il ne dispose pas d'une documentation officielle
 
-   * _ng2-file-upload _qui permet de déposer et de télécharger les fichiers (dans notre site la directrice pourra déposer les photos des enfants et des activités et les parents pourront les télécharger).
-   * _Matériel angulaire 2_ qui nous permettra de faire des boites de dialogue pour par exemple indiquer le chemin à suivre aux visiteurs du site.
-	      
-* Angular fournit des outils de routing ou de gestion du http ce qui nous permettront  de gérer beaucoup plus facilement les interactions avec l’api rest de notre projet
 
-* il propose sans cesse des nouvelles fonctionnalités améliorées
 
-* il utilise le modèle MVVM (Model-View-View-Model) permettant à plusieurs développeurs de travailler séparément sur une même section de l’application et en utilisant le même ensemble de données
-
- 
-Cependant, Angular dispose aussi d'inconvénient tels que :
-
-   * Les problèmes de migration qui peuvent apparaître lors du passage de l’ancienne version aux plus récentes.
-Pour contourner ce problème, nous installerons la dernière version de Angular afin de réduire les désagréments que pourront apporter cet inconvénient.
-
-   * comparer aux autres Framework, il est très lourd (143kb angular, 43 kb react, 33.5 vue).
-
-   *impossible de changer de version au cours du développement d'un projet.
 
 
 
