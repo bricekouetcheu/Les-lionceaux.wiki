@@ -30,24 +30,3 @@ par contre l'un des plus gros inconvénient de reactJS est qu'il ne dispose pas 
 
 ## Structure du projet 
 ![cp5](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/images/cp5.PNG)
-
-Lors de la création du projet avec Angular CLI la structure créée par défaut est la suivante:
-* e2e : ce dossier stock des scripts pour effectuer des tests unitaires, un ensemble de d'énoncé et d'instruction qui permettent de vérifier que son code fonctionne bien selon un certain cahier des charges.
-
-* src  : c'est dans ce dossier seront stockés nos fichiers sources,le code quoi. C'est dans ce dossier que l'on passera 99% du temps.
-
-* package json : fichier de configuration pour Node
-
-* node_modules : c'est dans ce dossier que sont installés tous les plugins Node installé via npm.
-
-* angular-cli.json : un fichier de configuration pour Angular CLI.
-
-* protractor.conf.js : Protractor est un outil utilisé pour les Tests unitaires. Ce fichier de configuration est utilisé par lui.
-
-* karma.conf.js : karma est un autre outil utilisé dans les tests unitaires. Tester son projet est une philosophie forte chez Angular.
-
-Dans le fichier source, nous avons un fichier app constitué de : 
-
-   * app.component.html qui permet de voir le code HTML correspondant à ce que nous voyons dans notre navigateur
-   * app.component.scss qui permet de gérer le côté css de la page sur le navigateur
-   * app.component.ts qui contient les selectors, mes templates et les fonctions qui seront appelé dans le app.component.html
