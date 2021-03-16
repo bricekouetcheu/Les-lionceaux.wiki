@@ -18,11 +18,11 @@ Cependant pour le développement Frontend de notre application web, nous avons d
 * il possède DOM virtuel (modèle d'objet de document) qui permet d'organiser des documents au format HTML, XHTML ou XML dans un arbre à partir duquel est mieux accepté par les navigateurs Web tout en analysant différents éléments de l'application Web.
  
 * Librairie JavaScript 100% open source qui reçoit beaucoup de mises à jour et d'améliorations quotidiennes en fonction des contributions des développeurs du monde entier.
+* Il produit du code « propre » (simple à lire), sa lecture permet de déterminer immédiatement quelles sont les fonctionnalités de notre application. Ce qui est essentiel pour la maintenance et l’expansion de notre projet dans le temps.
+
+* Il a un contenu référençable : C’est la fonctionnalité qui fait la différence par rapport aux autres frameworks. Grâce à l’utilisation d’un serveur Node, le code va pouvoir être généré côté client et côté serveur.
 
 par contre l'un des plus gros inconvénient de reactJS est sa documentation qui n'est pas assez fournie
-
-
-
 
 
 
