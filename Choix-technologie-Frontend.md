@@ -19,7 +19,7 @@ Cependant pour le développement Frontend de notre application web, nous avons d
  
 * Librairie JavaScript 100% open source qui reçoit beaucoup de mises à jour et d'améliorations quotidiennes en fonction des contributions des développeurs du monde entier.
 
-par contre l'un des plus gros inconvénient de reactJS est qu'il ne dispose pas d'une documentation officielle
+par contre l'un des plus gros inconvénient de reactJS est sa documentation qui n'est pas assez fournie
 
 
 
