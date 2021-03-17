@@ -9,7 +9,9 @@ est un Framework open-source qui a l’avantage d’être hyper compétitif sur 
 est une librairie JavaScript qui a fait ses preuves sur Facebook, Instagram et d’autres plateformes de social community development. Son principal avantage est qu’il permet de visualiser une page web dynamique ou interactive de manière simple, directe et rapide.
 
 3. Vue.js 
-Direct et simple d’utilisation, Vue.js est parfait pour les débutants qui souhaitent apprendre le développement des applications web de façon intéressante.
+Direct et simple d’utilisation, Vue.js est parfait pour les débutants qui souhaitent apprendre le développement des applications web de façon 
+intéressante.
+ 
 
 Cependant pour le développement Frontend de notre application web, nous avons décidé d'utiliser ReactJS pour plusieurs raisons. 
 
