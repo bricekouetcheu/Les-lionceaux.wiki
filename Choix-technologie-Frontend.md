@@ -24,7 +24,9 @@ Cependant pour le développement Frontend de notre application web, nous avons d
 
 * Il a un contenu référençable : C’est la fonctionnalité qui fait la différence par rapport aux autres frameworks. Grâce à l’utilisation d’un serveur Node, le code va pouvoir être généré côté client et côté serveur.
 
-par contre l'un des plus gros inconvénient de reactJS est sa documentation qui n'est pas assez fournie
+
+Comparé à Angular , ReactJS est beaucoup plus léger et facilite l'apprentissage cependant  il aura comme  inconvénient sa documentation qui n'est pas assez fournie
+
 
 
 
