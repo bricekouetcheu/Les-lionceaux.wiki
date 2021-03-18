@@ -24,8 +24,7 @@ Pour notre projet afin d’approfondir nos connaissances avec le langage Python,
 Flask   est un Framework simple, très léger, minimaliste mais qui offre moins de fonctionnalités que le Framework Django   qui est très lourd mais qui facilite à ses utilisateurs certaines taches communes de développement, comme l’authentification, le routage d’URL, ou encore la migration des schémas de base de données.  
  
  
-Revenons sur notre application, après avoir comparé ces deux Framework qui sont intéressant l’une à l’autres, notre choix s’est orienté vers Django comme Framework backend  
-•	Parce qu’il nous impose déjà une structure de projet (MVT) ce qui nous permettra d’emblée d’avoir une organisation rigoureuse de notre structure et un gain de contrairement à Flask qui 
+Revenons sur notre application, après avoir comparé ces deux Framework qui sont intéressant l’une à l’autres, notre choix s’est orienté vers Django comme Framework backend  parce qu’il nous impose déjà une structure de projet (MVT) ce qui nous permettra d’emblée d’avoir une organisation rigoureuse de notre structure et un gain de temps contrairement à Flask qui 
 nous laisse la liberté sur l’organisation de la structure du projet. 
 Nous l’avons également choisi pour sa popularité ce qui nous garantit un support en cas de problème. 
 
