@@ -1,1 +1,24 @@
-cd
+API est une abréviation et signifie Application Programming Interface (ou interface de programmation d’application, en français). c’est un moyen de communication entre deux logiciels, que ce soit entre différents composants d’une application ou entre deux applications différentes.
+
+on en distingue deux grands types qui sont les API REST (representational State Transfer ) et les API SOAP (simple Object Access Protocol).
+
+* # ETUDE COMPARATIVE
+
+SOAP est l’acronyme de Simple Object Access Protocol, ou protocole simple d’accès aux objets, en français. Contrairement à REST, il est considéré comme un protocole, et non comme un style d’architecture. 
+
+REST utilise le protocole HTTP pour communiquer, SOAP d’un autre côté peut utiliser de multiples moyens de communication. 
+
+##  REST
+il bénéficie de nombreux avantages tels que:
+la séparation du client et du serveur, qui aide à scaler plus facilement les applications ;
+le fait d’être stateless, ce qui rend les requêtes API très spécifiques et orientées vers le détail ;
+la possibilité de mise en cache, qui permet aux clients de sauvegarder les données, et donc de ne pas devoir constamment faire des requêtes aux serveurs. Son principal inconvénient réside au niveau de la sécurité car il n'est pas directement intégrable. il faut donc le développer par soi même
+
+## SOAP
+son principal avantage est il bénéficie d'une couche de sécurité et de confidentialité facilement intégralement. par contre il a quelques inconvénients. tels que  la complexité qui en ressort, car les développeurs doivent se coordonner pour s’assurer qu’ils communiquent de la même manière afin d’éviter les problèmes. De plus, le SOAP peut demander plus de bande passante, ce qui entraîne des temps de chargement beaucoup plus longs. 
+
+dans le cadre de notre projet nous avons donc décider de mettre en place une API REST pour sa nature plus légère et plus flexible
+
+source :https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web/6817216-identifiez-les-avantages-d-une-api-rest
+
+
