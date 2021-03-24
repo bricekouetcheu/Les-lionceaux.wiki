@@ -111,13 +111,15 @@ Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter 
 Tests d’acceptances :
 Scénario:
 * Etant donné que je suis sur la page de connexion
-* Et que j'ai un accès à mon espace personnel et à l’onglet galerie 
-* Quand je clique sur le bouton ajouter de galerie
-* Alors je suis redirigé vers un support de stockage pour uploader 
-* Quand je clique sur le bouton downloader de galerie 
-* Alors je peux télécharger des photos
-* Quand je clique sur le bouton delete de galerie 
-* Alors je supprime des photos
+
+Et que j'ai un accès à mon espace personnel et à l’onglet galerie 
+Quand je clique sur le bouton ajouter de galerie
+Alors je suis redirigé vers un support de stockage pour uploader 
+
+Quand je clique sur le bouton downloader de galerie 
+Alors je peux télécharger des photos
+Quand je clique sur le bouton delete de galerie 
+Alors je supprime des photos
 
 
 
