@@ -2,7 +2,7 @@ API est une abréviation et signifie Application Programming Interface (ou inter
 
 on en distingue deux grands types qui sont les API REST (representational State Transfer ) et les API SOAP (simple Object Access Protocol).
 
-* # ETUDE COMPARATIVE
+# ETUDE COMPARATIVE
 
 SOAP est l’acronyme de Simple Object Access Protocol, ou protocole simple d’accès aux objets, en français. Contrairement à REST, il est considéré comme un protocole, et non comme un style d’architecture. 
 
@@ -12,9 +12,9 @@ REST utilise le protocole HTTP pour communiquer, SOAP d’un autre côté peut u
  il bénéficie de nombreux avantages tels que:
 * la séparation du client et du serveur, qui aide à scaler plus facilement les applications ;
 
-*le fait d’être stateless, ce qui rend les requêtes API très spécifiques et orientées vers le détail ;
+* le fait d’être stateless, ce qui rend les requêtes API très spécifiques et orientées vers le détail ;
 
-*la possibilité de mise en cache, qui permet aux clients de sauvegarder les données, et donc de ne pas devoir constamment faire des requêtes aux serveurs. 
+* la possibilité de mise en cache, qui permet aux clients de sauvegarder les données, et donc de ne pas devoir constamment faire des requêtes aux serveurs. 
 
 Son principal inconvénient réside au niveau de la sécurité car il n'est pas directement intégrable. il faut donc le développer par soi même
 
