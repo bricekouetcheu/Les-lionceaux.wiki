@@ -44,7 +44,7 @@ Règles métiers :
 un petit formulaire contenant les informations de l’activité apparait quand je tape sur le bouton « ajouter une nouvelle activite »<br>
 une liste des activités a venir apparait lorsque je clique sur le bouton « consulter l’agenda »<br>
 
-Critère d’acceptation :
+Critère d’acceptation :<br>
 ETANT DONNEE : que je souhaite ajouter une nouvelle activité<br>
 ET : la date de cette activité est déjà réservée par une autre activité<br>
 ET : l’heure de cette activité est déjà réservée par une autre activité<br>
