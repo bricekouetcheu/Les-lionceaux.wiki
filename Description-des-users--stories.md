@@ -52,4 +52,45 @@ QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout<br>
 ALORS: pas d’enregistrement de la nouvelle activité <br>
 ET : notification pop-up signalant qu’une activité est déjà programmée pour cette plage horaire<br> 
 
+## Nadia Mbarushimana
+
+Titre  : Gestion d’un blog 
+
+ **Description** 
+
+En tant que directrice, j’aimerais mettre à disposition des parents un blog afin de leur fournir des conseils sur l’enfance ainsi que les éphémérides.
+
+
+**Règles métiers** :
+
+Implémentation d’une page  web  qui contiendra des conseils sur l’enfance  ainsi que les éphémérides  sur la crèche .   Cette page doit contenir un champ texte qu’on peut éditer ou supprimer  grâce à  différents boutons qui permettent de modifier , ajouter  et supprimer  les informations  .
+Ces informations pourront par la suite être sauvegardées  et  adaptées dans le blog .
+
+ **Critères d’acceptances**:
+
+**Scénario**
+
+Etant donnée que je suis sur cette page <br>
+Et que j’ai des informations à ajouter dans cette page <br>
+Quand je  clique sur le bouton ajouter   les informations .<br>
+Alors un champs texte  s’ouvre pour me permettre d’ajouter  un texte 
+
+
+Etant donnée que je suis sur cette page <br>
+Et que j’ai besoin  de modifier le contenu <br>
+Quand je clique sur le bouton modifier  .<br>
+Alors le  champs texte cible   s’ouvre pour me permettre de modifier le texte
+
+
+Etant donnée que je suis sur cette page ,<br>
+Et que J’ai besoin de sauvegarder les informations ajouter <br> 
+Quand je clique sur le bouton sauvegarder <br>
+Alors les informations sont mises à jours dans le blog 
+
+
+Etant donnée que je suis sur cette page ,<br>
+Et que J’ai besoin de supprimer le champs texte  pour en créer un autre <br>
+Quand je clique sur le bouton supprimer <br>
+Alors le champs contenant les informations  est supprimé
+
 
