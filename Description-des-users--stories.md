@@ -106,7 +106,7 @@ En tant que directrice , j’aimerais gérer une galerie photos afin de présent
 
 ### Règles métiers :
 Le bouton upload , download et delete permettent respectivement d’ajouter, télécharger et supprimer  les photos.
-Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site (pour certaines photo) et dans leur espace personnel pour les autres
+Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site  dans leur espace personnel dédié.
 
 Tests d’acceptances :
 Scénario:
