@@ -31,3 +31,25 @@ Et je sais voir le projet pédagogique de la crèche <br>
 Et je sais aussi avoir le contact de la crèche<br>
 Quand je clique sur l’onglet Home<br>
 
+
+## BRICE KOUETCHEU
+
+Titre : gerer l’agenda
+
+Description :
+En tant que directrice, j’aimerais gérer un agenda afin de planifier les activités futures.
+
+
+Règles métiers :
+un petit formulaire contenant les informations de l’activité apparait quand je tape sur le bouton « ajouter une nouvelle activite »
+une liste des activités a venir apparait lorsque je clique sur le bouton « consulter l’agenda »
+
+Critère d’acceptation :
+ETANT DONNEE : que je souhaite ajouter une nouvelle activité
+ET : la date de cette activité est déjà réservée par une autre activité
+ET : l’heure de cette activité est déjà réservée par une autre activité
+QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout
+ALORS: pas d’enregistrement de la nouvelle activité 
+ET : notification pop-up signalant qu’une activité est déjà programmée pour cette plage horaire 
+
+
