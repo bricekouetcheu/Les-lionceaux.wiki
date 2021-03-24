@@ -94,3 +94,31 @@ Quand je clique sur le bouton supprimer <br>
 Alors le champs contenant les informations  est supprimé
 
 
+***
+## Joel Yepgang
+
+Titre : « Pouvoir gérer une galerie photos»
+
+Type : user story
+
+Description :
+En tant que directrice , j’aimerais gérer une galerie photos afin de présenter nos activités.. (US3)
+
+### Règles métiers :
+Le bouton upload , download et delete permettent respectivement d’ajouter, télécharger et supprimer  les photos.
+Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site (pour certaines photo) et dans leur espace personnel pour les autres
+
+Tests d’acceptances :
+Scénario:
+* Etant donné que je suis sur la page de connexion
+* Et que j'ai un accès à mon espace personnel et à l’onglet galerie 
+* Quand je clique sur le bouton ajouter de galerie
+* Alors je suis redirigé vers un support de stockage pour uploader 
+* Quand je clique sur le bouton downloader de galerie 
+* Alors je peux télécharger des photos
+* Quand je clique sur le bouton delete de galerie 
+* Alors je supprime des photos
+
+
+
+
