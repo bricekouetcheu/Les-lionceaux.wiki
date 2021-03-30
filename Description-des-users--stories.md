@@ -1,10 +1,12 @@
 # Description des Users Stories<br>
+
+Générale :
  
 ### Aurelle Awountsa
 
 **Titre** : « Faire la page de présentation du site de la crèche les lionceaux»
 
-**Type** : user story
+
 
 **Description** :
 
@@ -52,7 +54,12 @@ QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout<br>
 ALORS: pas d’enregistrement de la nouvelle activité <br>
 ET : notification pop-up signalant qu’une activité est déjà programmée pour cette plage horaire<br> 
 
+Prérequis :  Mise en place de la base de données
+             Disponibilité de la page d'accueil
+ 
+
 ## Nadia Mbarushimana
+
 
 Titre  : Gestion d’un blog 
 
@@ -97,6 +104,11 @@ Et que J’ai besoin de le supprimer  <br>
 QUAND la directrice clique sur le bouton "supprimer" <br>
 ALORS l'article et son contenu sera supprimées <br>
 
+
+Prérequis :  Mise en place de la base de données <br>
+             Disponibilité de la page d'accueil <br>
+ 
+             
 ***
 ## Joel Yepgang
 
@@ -112,19 +124,20 @@ Le bouton upload , download et delete permettent respectivement d’ajouter, té
 Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site  dans leur espace personnel dédié.
 
 Tests d’acceptances :
-Scénario:<br>
-Etant donné que je suis sur la page de connexion
+Scénario:
+* Etant donné que je suis sur la page de connexion
 
-Et que je suis sur mon  espace personnel (Directrice)<br> 
-Quand je clique sur le bouton ajouter de galerie<br>
-Alors je suis redirigé vers un support de stockage pour uploader des images.<br>
+Et que j'ai un accès à mon espace personnel et à l’onglet galerie 
+Quand je clique sur le bouton ajouter de galerie
+Alors je suis redirigé vers un support de stockage pour uploader 
 
-Quand je clique sur le bouton downloader de galerie<br> 
-Alors je peux télécharger des photos<br>
+Quand je clique sur le bouton downloader de galerie 
+Alors je peux télécharger des photos
+Quand je clique sur le bouton delete de galerie 
+Alors je supprime des photos
 
-Quand je clique sur le bouton delete de galerie<br> 
-Alors je supprime des photos<br>
-
-
+Prérequis :  Mise en place de la base de données
+             Disponibilité de la page d'accueil
+ 
 
 
