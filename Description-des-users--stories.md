@@ -189,8 +189,7 @@ Prérequis :  <br>
 Critères d’acceptances :<br>
 Scénario:<br><br>
 Etant donné que je suis sur la page de connexion <br>
-Et que j'ai un accès à mon espace personnel (Directrice)<br>
-Et que j'aperçois d'un coups le bouton galerie <br> 
+Et que j'ai un accès à mon espace personnel (Directrice)<br> 
 Quand je clique sur le bouton galerie<br>
 Alors j'ai un accès aux différentes fonctionnalités (ajouter , télécharger et supprimer) <br><br>
 Quand je clique sur ajouter de galerie <br>
@@ -200,7 +199,7 @@ Alors je suis redirigé vers un support de stockage local ou externe pour upload
 
 Quand je clique sur le bouton télécharger de galerie <br>
 Alors je peux télécharger des photos sur un support<br><br>
-Quand je clique sur le bouton delete de galerie <br>
+Quand je clique sur le bouton supprimé de galerie <br>
 Alors je supprime la ou les photos sélectionnées 
 * en cas de réussite l'image est supprimé de la page voir du serveur de DB ou de la db
 * en cas d'erreur un aperçu de l'image reste disponible
