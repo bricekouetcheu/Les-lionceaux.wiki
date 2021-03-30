@@ -1,6 +1,19 @@
 # References
 ## Frontend
+https://www.ganatan.com/tutorials/routing-avec-angular<br>
+https://esokia.com/fr/blog/comparatif-angular-reactjs-vuejs<br>
+https://www.codeur.com/blog/choisir-framework-javascript/<br>
+https://formationjavascript.com/angular2-vs-react/<br>
+https://blog.dyma.fr/quel-framework-choisir-en-2020-angular-vue-js-ou-react/<br>
+https://www.youtube.com/watch?v=NPvjiYeLfVw<br>
+https://www.youtube.com/watch?v=D3oivlcoEvw<br>
+https://www.youtube.com/watch?v=D3oivlcoEvw<br>
+https://easypartner.fr/blog/que-choisir-entre-react-ou-angular/<br>
+https://waytolearnx.com/2019/03/difference-entre-angular-et-react.html<br>
+
 ## Backend
+https://www.ganatan.com/tutorials/django-avec-angular<br>
+https://openclassrooms.com/fr/courses/4425076-decouvrez-le-framework-django<br>
 ## Base de données
 
 ## Api
