@@ -104,8 +104,9 @@ QUAND : la directrice appuie sur le bouton "aperçu" <br>
 ALORS: Une autre page s'ouvre pour afficher l'article  <br>
 
 
-## Prérequis :  Mise en place de la base de données <br>
-                Disponibilité de la page d'accueil <br>
+## Prérequis :  <br>
+Mise en place de la base de données <br>
+Disponibilité de la page d'accueil <br>
  
              
 ***
