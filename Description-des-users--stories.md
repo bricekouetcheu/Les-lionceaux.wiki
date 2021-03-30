@@ -35,7 +35,7 @@ Quand je clique sur l’onglet Home<br><br>
 Ce qu'il se passe en cas d'erreur:<br>
 
 Étant donnée que je suis un  visiteur et que je veux accéder à la page de présentation du site<br> 
-Si je fais une erreur sur le lien de la page<br>
+Si je fais une erreur sur le lien d'accès de la page de presentation <br>
 Je reçois un message d’erreur NOT FOUND 404<br>
 
 
