@@ -59,6 +59,10 @@ Règles métiers :
 un petit formulaire contenant les informations de l’activité apparait quand je tape sur le bouton « ajouter une nouvelle activite »<br>
 une liste des activités a venir apparait lorsque je clique sur le bouton « consulter l’agenda »<br>
 
+**Prérequis** :  <br>
+Mise en place de la base de données <br>
+Disponibilité de la page d'accueil <br>
+
 Critère d’acceptation :<br>
 ETANT DONNEE : que je souhaite ajouter une nouvelle activité<br>
 ET : la date de cette activité est déjà réservée par une autre activité<br>
@@ -67,8 +71,6 @@ QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout<br>
 ALORS: pas d’enregistrement de la nouvelle activité <br>
 ET : notification pop-up signalant qu’une activité est déjà programmée pour cette plage horaire<br> 
 
-Prérequis :  Mise en place de la base de données
-             Disponibilité de la page d'accueil
  
 
 ## Nadia Mbarushimana
@@ -81,12 +83,17 @@ Titre  : Gestion d’un blog
 En tant que directrice, j’aimerais mettre à disposition des parents un blog afin de leur fournir des conseils sur l’enfance ainsi que les éphémérides.
 
 
+ 
 **Règles métiers** :
 
 Implémentation d’une page  web  qui contiendra des conseils sur l’enfance  ainsi que les éphémérides  sur la crèche .   Cette page doit contenir un champ texte qu’on peut éditer ou supprimer  grâce à  différents boutons qui permettent de modifier , ajouter  et supprimer  les informations  .
 Ces informations pourront par la suite être sauvegardées  et  adaptées dans le blog .
 
- **Critères d’acceptances**:
+**Prérequis** :  <br>
+Mise en place de la base de données <br>
+Disponibilité de la page d'accueil <br>
+ 
+**Critères d’acceptances**:
 
 **Scénario**
 
@@ -121,10 +128,7 @@ ET en cas d'erreur , la page affiche l'erreur 404 "not found"
 
 
 
-## Prérequis :  <br>
-Mise en place de la base de données <br>
-Disponibilité de la page d'accueil <br>
- 
+
              
 ***
 ## Joel Yepgang
