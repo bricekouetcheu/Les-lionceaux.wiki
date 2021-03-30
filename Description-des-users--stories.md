@@ -79,29 +79,33 @@ Ces informations pourront par la suite être sauvegardées  et  adaptées dans l
 
 Critère d’acceptation :<br>
 ETANT DONNEE : que je souhaite ajouter un article dans le blog
-ET : le titre ,la description, l'auteur de l'article <br>
+ET : le titre ,la description, l'auteur de l'article  et le lien de la page <br>
 ET : la date  et l'heure de création de l'article <br>
-QUAND : la directrice appuie sur le bouton "rédiger" <br>
+QUAND : J' appuie sur le bouton "rédiger" <br>
 ALORS: Une section contenant des champs pour le titre ,la description, l'auteur et la date de création de l'article est crée   <br>
 
 ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
 Et que je peux modifier mon article <br>
-QUAND : la directrice appuie sur le bouton "aperçu" <br>
+QUAND : J'appuie sur le bouton "aperçu" <br>
 ALORS: Une autre page s'ouvre pour afficher l'article  <br>
+en cas d'erreur ou champs vide, le bouton est désactivé
 
 ETANT DONNEE : que je souhaite modifier l'article <br>
-QUAND : la directrice appuie sur le bouton "modifier" <br>
+QUAND : J' appuie sur le bouton "modifier" <br>
 ALORS: Dans la section description , elle peut mettre à jour les informations se trouvant dans l'article <br>
 
 ETANT DONNEE que l'article existe <br>
 Et que J’ai besoin de le supprimer  <br>
-QUAND la directrice clique sur le bouton "supprimer" <br>
+QUAND je clique sur le bouton "supprimer" <br>
 ALORS l'article et son contenu sera supprimées <br>
 
 ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
 Et que je peux modifier mon article <br>
-QUAND : la directrice appuie sur le bouton "aperçu" <br>
+QUAND : j' appuie sur le bouton "aperçu" <br>
 ALORS: Une autre page s'ouvre pour afficher l'article  <br>
+ET en cas d'erreur , la page affiche l'erreur 404 "not found"
+
+
 
 
 ## Prérequis :  <br>
