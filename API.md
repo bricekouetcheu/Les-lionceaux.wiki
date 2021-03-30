@@ -25,6 +25,5 @@ son principal avantage est il bénéficie d'une couche de sécurité et de confi
 
 Dans le cadre de notre projet nous avons donc décider de mettre en place une API REST pour sa nature plus légère et plus flexible
 
-source :https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web/6817216-identifiez-les-avantages-d-une-api-rest
 
 
