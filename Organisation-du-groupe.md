@@ -1,5 +1,5 @@
 
- **répartition des rôles** 
+ **Répartition des rôles** 
 
 * Joel:         Gestion des équipes 
 
