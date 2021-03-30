@@ -120,30 +120,34 @@ En tant que directrice , j’aimerais gérer une galerie photos afin de présent
 
 ### Règles métiers :
 Le bouton upload , download et delete permettent respectivement d’ajouter, télécharger et supprimer  les photos.
-Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site  dans leur espace personnel dédié.<br>
+Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site et  dans leur espace personnel respectif.<br>
 
 Prérequis :  <br>
 
-1. Mise en place de la base de données pour <br>
+1. Disponibilité de la page d'accueil<br>
 
+2. Mise en place de la base de données pour <br>
 * stocker les images sous forme de fichier dans le système de fichiers et créer un enregistrement dans une table avec le chemin exact de l'image.
-
 * stocker l'image elle-même dans une table en utilisant une "image" ou "données binaires" type de données du serveur de base de donnée <br>
 * stocker les informations utilisateurs <br> 
-2. Disponibilité de la page d'accueil
 
-Tests d’acceptances :
-Scénario:
-Etant donné que je suis sur la page de connexion
 
-Et que j'ai un accès à mon espace personnel (Direction) et à l’onglet galerie <br>
+Critères d’acceptances :<br>
+Scénario:<br>
+Etant donné que je suis sur la page de connexion <br>
+
+Et que j'ai un accès à mon espace personnel (Directrice)<br> 
 Quand je clique sur le bouton ajouter de galerie <br>
-Alors je suis redirigé vers un support de stockage local pour uploader <br>
+Alors je suis redirigé vers un support de stockage local pour uploader:
+ * en cas de réussite l'image correspondante apparait <br>
+* en cas d'erreur vous êtes notifier <br>
 
 Quand je clique sur le bouton downloader de galerie <br>
-Alors je peux télécharger des photos<br>
+Alors je peux télécharger des photos<br><br>
 Quand je clique sur le bouton delete de galerie <br>
-Alors je supprime des photos<br>
+Alors je supprime la ou les photos sélectionnées <br>
+* en cas de réussite l'image est supprimé de la page voir du serveur de DB ou de la db
+   
 
 
  
