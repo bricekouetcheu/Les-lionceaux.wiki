@@ -112,17 +112,18 @@ Le bouton upload , download et delete permettent respectivement d’ajouter, té
 Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site  dans leur espace personnel dédié.
 
 Tests d’acceptances :
-Scénario:
-* Etant donné que je suis sur la page de connexion
+Scénario:<br>
+Etant donné que je suis sur la page de connexion
 
-Et que j'ai un accès à mon espace personnel et à l’onglet galerie 
-Quand je clique sur le bouton ajouter de galerie
-Alors je suis redirigé vers un support de stockage pour uploader 
+Et que je suis sur mon  espace personnel (Directrice)<br> 
+Quand je clique sur le bouton ajouter de galerie<br>
+Alors je suis redirigé vers un support de stockage pour uploader des images.<br>
 
-Quand je clique sur le bouton downloader de galerie 
-Alors je peux télécharger des photos
-Quand je clique sur le bouton delete de galerie 
-Alors je supprime des photos
+Quand je clique sur le bouton downloader de galerie<br> 
+Alors je peux télécharger des photos<br>
+
+Quand je clique sur le bouton delete de galerie<br> 
+Alors je supprime des photos<br>
 
 
 
