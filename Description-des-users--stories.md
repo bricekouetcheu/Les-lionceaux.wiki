@@ -120,23 +120,32 @@ En tant que directrice , j’aimerais gérer une galerie photos afin de présent
 
 ### Règles métiers :
 Le bouton upload , download et delete permettent respectivement d’ajouter, télécharger et supprimer  les photos.
-Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site  dans leur espace personnel dédié.
+Quand j’ajoute une photo, un parent , visiteur ou accueillante peut consulter sur le site  dans leur espace personnel dédié.<br>
+
+Prérequis :  <br>
+
+1. Mise en place de la base de données pour <br>
+
+* stocker les images sous forme de fichier dans le système de fichiers et créer un enregistrement dans une table avec le chemin exact de l'image.
+
+* stocker l'image elle-même dans une table en utilisant une "image" ou "données binaires" type de données du serveur de base de donnée <br>
+* stocker les informations utilisateurs <br> 
+2. Disponibilité de la page d'accueil
 
 Tests d’acceptances :
 Scénario:
-* Etant donné que je suis sur la page de connexion
+Etant donné que je suis sur la page de connexion
 
-Et que j'ai un accès à mon espace personnel et à l’onglet galerie 
-Quand je clique sur le bouton ajouter de galerie
-Alors je suis redirigé vers un support de stockage pour uploader 
+Et que j'ai un accès à mon espace personnel (Direction) et à l’onglet galerie <br>
+Quand je clique sur le bouton ajouter de galerie <br>
+Alors je suis redirigé vers un support de stockage local pour uploader <br>
 
-Quand je clique sur le bouton downloader de galerie 
-Alors je peux télécharger des photos
-Quand je clique sur le bouton delete de galerie 
-Alors je supprime des photos
+Quand je clique sur le bouton downloader de galerie <br>
+Alors je peux télécharger des photos<br>
+Quand je clique sur le bouton delete de galerie <br>
+Alors je supprime des photos<br>
 
-Prérequis :  Mise en place de la base de données
-             Disponibilité de la page d'accueil
+
  
 
 
