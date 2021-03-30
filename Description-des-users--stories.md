@@ -93,6 +93,37 @@ Et que J’ai besoin de supprimer le champs texte  pour en créer un autre <br>
 Quand je clique sur le bouton supprimer <br>
 Alors le champs contenant les informations  est supprimé
 
+======================================
+
+## Update
+
+
+Critère d’acceptation :<br>
+ETANT DONNEE : que je souhaite ajouter un article dans le blog
+ET : le titre ,la description, l'auteur de l'article <br>
+ET : la date  et l'heure de création de l'article <br>
+
+QUAND : la directrice appuie sur le bouton "rédiger" <br>
+ALORS: Une section contenant des champs pour le titre ,la description, l'auteur et la date de création de l'article est crée   <br>
+
+ETANT DONNEE : que je souhaite une image de couverture dans l'article du blog
+ET  que j'ai déjà crée mon article 
+QUAND : la directrice appuie sur le bouton "couverture" <br>
+ALORS: Elle est rédigée vers les images se trouvant dans son répertoire en local pour un upload  <br>
+
+ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication
+Et que je peux modifier mon article 
+QUAND : la directrice appuie sur le bouton "aperçu" <br>
+ALORS: Une autre page s'ouvre pour afficher l'article  <br>
+
+ETANT DONNEE : que je souhaite publier l'article
+QUAND : la directrice appuie sur le bouton "publier" <br>
+ALORS: Dans la page blog , je peux voir les articles publiés <br>
+
+ETANT DONNEE que l'article existe <br>
+Et que J’ai besoin de le supprimer  <br>
+QUAND la directrice clique sur le bouton "supprimer" <br>
+ALORS l'article et son contenu sera supprimées <br>
 
 ***
 ## Joel Yepgang
