@@ -70,34 +70,6 @@ Ces informations pourront par la suite être sauvegardées  et  adaptées dans l
 
 **Scénario**
 
-Etant donnée que je suis sur cette page <br>
-Et que j’ai des informations à ajouter dans cette page <br>
-Quand je  clique sur le bouton ajouter   les informations .<br>
-Alors un champs texte  s’ouvre pour me permettre d’ajouter  un texte 
-
-
-Etant donnée que je suis sur cette page <br>
-Et que j’ai besoin  de modifier le contenu <br>
-Quand je clique sur le bouton modifier  .<br>
-Alors le  champs texte cible   s’ouvre pour me permettre de modifier le texte
-
-
-Etant donnée que je suis sur cette page ,<br>
-Et que J’ai besoin de sauvegarder les informations ajouter <br> 
-Quand je clique sur le bouton sauvegarder <br>
-Alors les informations sont mises à jours dans le blog 
-
-
-Etant donnée que je suis sur cette page ,<br>
-Et que J’ai besoin de supprimer le champs texte  pour en créer un autre <br>
-Quand je clique sur le bouton supprimer <br>
-Alors le champs contenant les informations  est supprimé
-
-======================================
-
-## Update
-
-
 Critère d’acceptation :<br>
 ETANT DONNEE : que je souhaite ajouter un article dans le blog
 ET : le titre ,la description, l'auteur de l'article <br>
@@ -105,19 +77,20 @@ ET : la date  et l'heure de création de l'article <br>
 QUAND : la directrice appuie sur le bouton "rédiger" <br>
 ALORS: Une section contenant des champs pour le titre ,la description, l'auteur et la date de création de l'article est crée   <br>
 
-ETANT DONNEE : que je souhaite une image de couverture dans l'article du blog <br>
-ET  que j'ai déjà crée mon article <br>
-QUAND : la directrice appuie sur le bouton "couverture" <br>
-ALORS: Elle est rédigée vers les images se trouvant dans son répertoire en local pour un upload  <br>
 
 ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
 Et que je peux modifier mon article <br>
 QUAND : la directrice appuie sur le bouton "aperçu" <br>
 ALORS: Une autre page s'ouvre pour afficher l'article  <br>
 
-ETANT DONNEE : que je souhaite publier l'article <br>
-QUAND : la directrice appuie sur le bouton "publier" <br>
-ALORS: Dans la page blog , je peux voir les articles publiés <br>
+ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
+Et que je peux modifier mon article <br>
+QUAND : la directrice appuie sur le bouton "aperçu" <br>
+ALORS: Une autre page s'ouvre pour afficher l'article  <br>
+
+ETANT DONNEE : que je souhaite modifier l'article <br>
+QUAND : la directrice appuie sur le bouton "modifier" <br>
+ALORS: Dans la section description , elle peut mettre à jour les informations se trouvant dans l'article <br>
 
 ETANT DONNEE que l'article existe <br>
 Et que J’ai besoin de le supprimer  <br>
