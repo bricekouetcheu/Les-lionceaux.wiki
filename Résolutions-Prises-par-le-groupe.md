@@ -5,5 +5,6 @@ Nous avons pris comme résolution:<br>
          1.  les API
          2. la base de données
          3. le Backend
-         4. le Frontend
-     * 
+         4. le Frontend<br>
+
+    * D'être plus proactif avec la dame afin de pouvoir vite passer sur les difficultés.
