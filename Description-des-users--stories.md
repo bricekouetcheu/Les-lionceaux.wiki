@@ -134,7 +134,7 @@ Titre : « Pouvoir gérer une galerie photos»
 Type : user story
 
 Description :
-En tant que directrice , j’aimerais gérer une galerie photos afin de présenter nos activités.. (US3)
+En tant que directrice , je souhaiterai gérer une galerie photos afin de présenter nos activités.. (US3)
 
 ### Règles métiers :
 Le bouton upload , download et delete permettent respectivement d’ajouter, télécharger et supprimer  les photos.
@@ -151,23 +151,20 @@ Prérequis :  <br>
 
 
 Critères d’acceptances :<br>
-Scénario:<br>
+Scénario:<br><br>
 Etant donné que je suis sur la page de connexion <br>
+Et que j'ai un accès à mon espace personnel (Directrice)<br>
+Et que j'aperçois d'un coups le bouton galerie <br> 
+Quand je clique sur le bouton galerie<br>
+Alors j'ai un accès aux différentes fonctionnalités (ajouter , télécharger et supprimer) <br><br>
+Quand je clique sur ajouter de galerie <br>
+Alors je suis redirigé vers un support de stockage local ou externe pour uploader une ou plusieurs photos :
+ * en cas de réussite les image correspondantes apparaitrons sur la page galerie du site web <br>
+* en cas d'erreur vous êtes notifier ( veuillez choisir un support enfin d'uploader)<br><br>
 
-Et que j'ai un accès à mon espace personnel (Directrice)<br> 
-Quand je clique sur le bouton ajouter de galerie <br>
-Alors je suis redirigé vers un support de stockage local pour uploader:
- * en cas de réussite l'image correspondante apparait <br>
-* en cas d'erreur vous êtes notifier <br>
-
-Quand je clique sur le bouton downloader de galerie <br>
-Alors je peux télécharger des photos<br><br>
+Quand je clique sur le bouton télécharger de galerie <br>
+Alors je peux télécharger des photos sur un support<br><br>
 Quand je clique sur le bouton delete de galerie <br>
-Alors je supprime la ou les photos sélectionnées <br>
+Alors je supprime la ou les photos sélectionnées 
 * en cas de réussite l'image est supprimé de la page voir du serveur de DB ou de la db
-   
-
-
- 
-
-
+* en cas d'erreur un aperçu de l'image reste disponible
