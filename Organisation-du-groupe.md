@@ -9,6 +9,10 @@
 
 * Brice :  Gestion du versionning ( contrôle, rappel et mise à jours)
 
+les réunions sont planifier et structuré selon les horaires et disponibilités de chaque membre.<br>
+pour des travaux de recherches chaque collaborateurs veille à ramener une solution et une synthèse commune est effectué.<br>
+le choix tu responsable d'une présentation est effectué par tour de rôle<br>
+
 
 
 **Aspect pratique à améliorer en Equipe** <br><br>
