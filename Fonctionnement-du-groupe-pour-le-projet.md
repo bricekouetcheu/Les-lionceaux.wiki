@@ -1,0 +1,1 @@
+Jusqu'à present, pour réaliser le projet, nous nous répartissons les taches à faire avant différent coaching et nous tablons dessus le weekend avant le coaching et le mardi veille du coaching, nous passons en revu ce qu'il y avait encore à faire
