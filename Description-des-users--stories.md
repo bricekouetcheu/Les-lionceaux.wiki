@@ -84,12 +84,6 @@ ET : la date  et l'heure de création de l'article <br>
 QUAND : la directrice appuie sur le bouton "rédiger" <br>
 ALORS: Une section contenant des champs pour le titre ,la description, l'auteur et la date de création de l'article est crée   <br>
 
-
-ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
-Et que je peux modifier mon article <br>
-QUAND : la directrice appuie sur le bouton "aperçu" <br>
-ALORS: Une autre page s'ouvre pour afficher l'article  <br>
-
 ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
 Et que je peux modifier mon article <br>
 QUAND : la directrice appuie sur le bouton "aperçu" <br>
@@ -104,9 +98,14 @@ Et que J’ai besoin de le supprimer  <br>
 QUAND la directrice clique sur le bouton "supprimer" <br>
 ALORS l'article et son contenu sera supprimées <br>
 
+ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
+Et que je peux modifier mon article <br>
+QUAND : la directrice appuie sur le bouton "aperçu" <br>
+ALORS: Une autre page s'ouvre pour afficher l'article  <br>
 
-Prérequis :  Mise en place de la base de données <br>
-             Disponibilité de la page d'accueil <br>
+
+## Prérequis :  Mise en place de la base de données <br>
+                Disponibilité de la page d'accueil <br>
  
              
 ***
