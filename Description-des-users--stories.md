@@ -31,7 +31,20 @@ Et je sais voir des photos de la crèches<br>
 Et je sais voir le blog<br>
 Et je sais voir le projet pédagogique de la crèche <br>
 Et je sais aussi avoir le contact de la crèche<br>
-Quand je clique sur l’onglet Home<br>
+Quand je clique sur l’onglet Home<br><br>
+Ce qu'il se passe en cas d'erreur:<br>
+
+Étant donnée que je suis un  visiteur et que je veux accéder à la page de présentation du site<br> 
+Si je fais une erreur sur le lien de la page<br>
+Je reçois un message d’erreur NOT FOUND 404<br>
+
+
+Pour réaliser cette User Storie il faut comme librairies:
+* react-dom
+* react-router-dom
+* sass
+* react
+
 
 
 ## BRICE KOUETCHEU
