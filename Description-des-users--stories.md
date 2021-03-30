@@ -22,6 +22,7 @@ Une barre de navigation contiendra les liens vers les pages: Accueil, Galerie Ph
 Quand je fais un clic sur un lien ca me renvoie vers la page dédiée à celle-ci
 
 
+
 **Critères d’acceptances** :
 
 **Scénario**:
@@ -46,7 +47,6 @@ Pour réaliser cette User Storie il faut comme librairies:
 * react
 
 
-
 ## BRICE KOUETCHEU
 
 Titre : gerer l’agenda
@@ -58,18 +58,50 @@ En tant que directrice, j’aimerais gérer un agenda afin de planifier les acti
 Règles métiers :
 un petit formulaire contenant les informations de l’activité apparait quand je tape sur le bouton « ajouter une nouvelle activite »<br>
 une liste des activités a venir apparait lorsque je clique sur le bouton « consulter l’agenda »<br>
-
 **Prérequis** :  <br>
 Mise en place de la base de données <br>
 Disponibilité de la page d'accueil <br>
 
-Critère d’acceptation :<br>
+Critère d’acceptation 1:<br>
 ETANT DONNEE : que je souhaite ajouter une nouvelle activité<br>
 ET : la date de cette activité est déjà réservée par une autre activité<br>
 ET : l’heure de cette activité est déjà réservée par une autre activité<br>
 QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout<br>
 ALORS: pas d’enregistrement de la nouvelle activité <br>
 ET : notification pop-up signalant qu’une activité est déjà programmée pour cette plage horaire<br> 
+
+critere d'acceptation 2:<br> 
+
+ETANT DONNEE : que je souhaite ajouter une nouvelle activité <br> 
+ET : la date de cette activité n'est pas déjà réservée par une autre activité <br> 
+ET : l’heure de cette activité n'est pas déjà réservée par une autre activité <br> 
+QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout<br> 
+ALORS: 	Ajout de la nouvelle activité <br> 
+ET : notification pop-up signalant qu’une nouvelle activité a été ajouter<br> 
+
+critere d'acceptation 3:<br> 
+
+ETANT DONNEE : que je souhaite modifier une activité deja encodée <br> 
+ET : la date de cette activité est déjà réservée par une autre activité<br> 
+ET : l’heure de cette activité est déjà réservée par une autre activite<br> 
+QUAND : la directrice clique sur le bouton "modifier" de l'activité<br> 
+ALORS : pas de modification <br>  
+ET: notification pop-up signalant un refus <br> 
+
+
+critere d'acceptation 4:<br> 
+
+ETANT DONNEE: que je souhaite supprimer une activité<br> 
+QUAND: la directrice clique sur le bouton "supprimer"<br> 
+ALORS: retrait de l'activité de la liste des activités a venir et de la base de données<br> 
+ET: notification pop-up signalant une reussite de l'operation <br> 
+
+critere d'acceptation 5:<br> 
+
+ETANT DONNEE : que je souhaites consulter les activités a venir<br> 
+QUAND : la directrice clique sur le bouton "consulter"<br> 
+ALORS : affichages des differents activités a venir<br> 
+
 
  
 
