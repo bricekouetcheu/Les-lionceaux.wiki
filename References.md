@@ -25,3 +25,4 @@ https://openclassrooms.com/fr/courses/4425076-decouvrez-le-framework-django<br>
 
 ## US
 
+https://www.all4test.fr/blog-du-testeur/criteres-dacceptation-objectifs-formats-best-practice/#:~:text=%20Principaux%20objectifs%20des%20critères%20d’acceptation%20%201,communication.%20Les%20critères%20d’acceptation%20synchronisent%20les...%20More
