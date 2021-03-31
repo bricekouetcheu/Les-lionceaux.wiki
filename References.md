@@ -10,6 +10,7 @@ https://www.youtube.com/watch?v=D3oivlcoEvw<br>
 https://www.youtube.com/watch?v=D3oivlcoEvw<br>
 https://easypartner.fr/blog/que-choisir-entre-react-ou-angular/<br>
 https://waytolearnx.com/2019/03/difference-entre-angular-et-react.html<br>
+https://openclassrooms.com/fr/courses/4664381-realisez-une-application-web-avec-react-js
 
 ## Backend
 https://www.ganatan.com/tutorials/django-avec-angular<br>
@@ -21,3 +22,6 @@ https://openclassrooms.com/fr/courses/4425076-decouvrez-le-framework-django<br>
 * [https://www.django-rest-framework.org](https://www.django-rest-framework.org)
 * [https://djangostars.com/blog/rest-apis-django-development/](https://djangostars.com/blog/rest-apis-django-development/)
 * [https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web/6817216-identifiez-les-avantages-d-une-api-rest](https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web/6817216-identifiez-les-avantages-d-une-api-rest)
+
+## US
+
