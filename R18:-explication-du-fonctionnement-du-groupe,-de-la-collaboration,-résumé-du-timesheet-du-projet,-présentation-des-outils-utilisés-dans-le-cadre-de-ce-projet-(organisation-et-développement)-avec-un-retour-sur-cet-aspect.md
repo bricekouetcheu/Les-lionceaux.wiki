@@ -1,4 +1,4 @@
-**Répartition des rôles** 
+# Répartition des rôles
 
 * Joel:         Gestion des équipes 
 
@@ -21,6 +21,14 @@ Pour que nous puissions avancé dans la réalisation de ce projet, nous devons:<
 * Revoir l'organisation et les techniques d'apprentissages de différents langages à utiliser.
 
 
+
+# Fonctionnement du groupe pour le projet
+
+
+Jusqu'à present, pour réaliser le projet<br> le mercredi soir après un coaching<br>nous faisons une reunion sur les différentes remarques faites par la dame<br> nous nous répartissons les taches à faire avant différent coaching <br>nous tablons dessus le weekend avant le coaching <br> le mardi veille du coaching, nous passons en revu ce qu'il y avait encore à faire.<br>
+Si l'un des membres lors de la réalisation de sa tache à rencontrer des difficultés<br> nous travaillons tous dessus et nous afin de pouvoir avancer .
+
+
 # Outils
 
 Pour notre Frontend, nous avons utilisé: 
@@ -30,3 +38,6 @@ Pour notre Frontend, nous avons utilisé:
 * **React** que nous avons installé via le terminal de l'IDE Webstorm comme Framework Frontend 
 
 * **Git** via le terminal de l'IDE webstorm
+
+
+
