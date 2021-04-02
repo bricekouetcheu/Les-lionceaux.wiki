@@ -2,7 +2,7 @@
 
 ## Présentation du client
 
-Les lionceaux situé au centre de  louvain-la-neuve avec comme directrice madame francoise est une crèche pour enfants de moins de 5 ans qui apporte un suivi à chaque enfant tout en les accompagnant dans leurs éveils.C’est ainsi l’occasion de favoriser la sociabilisation de l’enfant puisqu’il est en contact avec d’autres enfants de son âge mais également d’autres adultes que ses parents.
+Les lionceaux situé au centre de  Louvain-la-neuve avec comme directrice Madame Alice est une crèche pour enfants de moins de 5 ans qui apporte un suivi à chaque enfant tout en les accompagnant dans leurs éveils.C’est ainsi l’occasion de favoriser la sociabilisation de l’enfant puisqu’il est en contact avec d’autres enfants de son âge mais également d’autres adultes que ses parents.
 
  # Présentation du projet
  
