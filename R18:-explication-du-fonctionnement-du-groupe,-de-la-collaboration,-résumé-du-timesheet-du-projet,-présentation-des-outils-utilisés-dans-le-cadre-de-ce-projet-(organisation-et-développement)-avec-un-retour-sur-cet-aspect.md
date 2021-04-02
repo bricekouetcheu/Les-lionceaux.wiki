@@ -29,6 +29,20 @@ Jusqu'à present, pour réaliser le projet<br> le mercredi soir après un coachi
 Si l'un des membres lors de la réalisation de sa tache à rencontrer des difficultés<br> nous travaillons tous dessus et nous afin de pouvoir avancer .
 
 
+# Résolutions Prises par le groupe
+
+Nous avons pris comme résolution:<br>
+    * Avoir des jours fixes qui nous permettrons de tabler les états d'avancement du projet.<br>
+    * Avant la fin des congés de Pâques d'avoir avancer pas dans la réalisation de notre projet en ce qui concerne principalement:<br>
+         
+         1.  les API
+         2. la base de données
+         3. le Backend
+         4. le Frontend<br>
+
+    * D'être plus proactif avec la dame afin de pouvoir vite passer sur les difficultés.
+
+
 # Outils
 
 Pour notre Frontend, nous avons utilisé: 
