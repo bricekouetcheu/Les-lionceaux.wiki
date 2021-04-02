@@ -19,3 +19,14 @@ Pour que nous puissions avancé dans la réalisation de ce projet, nous devons:<
 * Revoir notre planning de travail
 * Revoir notre méthode de travail
 * Revoir l'organisation et les techniques d'apprentissages de différents langages à utiliser.
+
+
+# Outils
+
+Pour notre Frontend, nous avons utilisé: 
+  
+* **Webstorm** comme IDE pour exécuter les différents codes liés à notre Frontend
+
+* **React** que nous avons installé via le terminal de l'IDE Webstorm comme Framework Frontend 
+
+* **Git** via le terminal de l'IDE webstorm
