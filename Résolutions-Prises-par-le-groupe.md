@@ -1,3 +1,5 @@
+# Résolutions Prises par le groupe
+
 Nous avons pris comme résolution:<br>
     * Avoir des jours fixes qui nous permettrons de tabler les états d'avancement du projet.<br>
     * Avant la fin des congés de Pâques d'avoir avancer pas dans la réalisation de notre projet en ce qui concerne principalement:<br>
