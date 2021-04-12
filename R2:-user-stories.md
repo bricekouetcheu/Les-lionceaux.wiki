@@ -69,7 +69,7 @@ ET : la date de cette activité est déjà réservée par une autre activité<br
 ET : l’heure de cette activité est déjà réservée par une autre activité<br>
 QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout<br>
 ALORS: pas d’enregistrement de la nouvelle activité <br>
-ET : notification pop-up signalant qu’une activité est déjà programmée pour cette plage horaire<br> 
+ET : notification pop-up contenant le message "operation impossible! cette plage horaire est deja reservée" <br> 
 
 critere d'acceptation 2:<br> 
 
@@ -78,7 +78,7 @@ ET : la date de cette activité n'est pas déjà réservée par une autre activi
 ET : l’heure de cette activité n'est pas déjà réservée par une autre activité <br> 
 QUAND : la directrice appuie sur le bouton valider du formulaire d’ajout<br> 
 ALORS: 	Ajout de la nouvelle activité <br> 
-ET : notification pop-up signalant qu’une nouvelle activité a été ajouter<br> 
+ET : notification pop-up avec comme message "nouvelle activité enregistrée" <br> 
 
 critere d'acceptation 3:<br> 
 
@@ -87,7 +87,7 @@ ET : la date de cette activité est déjà réservée par une autre activité<br
 ET : l’heure de cette activité est déjà réservée par une autre activite<br> 
 QUAND : la directrice clique sur le bouton "modifier" de l'activité<br> 
 ALORS : pas de modification <br>  
-ET: notification pop-up signalant un refus <br> 
+ET: notification pop-up contenant le message "operation impossible! cette plage horaire est deja reservée" <br> 
 
 
 critere d'acceptation 4:<br> 
@@ -95,11 +95,12 @@ critere d'acceptation 4:<br>
 ETANT DONNEE: que je souhaite supprimer une activité<br> 
 QUAND: la directrice clique sur le bouton "supprimer"<br> 
 ALORS: retrait de l'activité de la liste des activités a venir et de la base de données<br> 
-ET: notification pop-up signalant une reussite de l'operation <br> 
+ET: notification pop-up avec comme message "suppression reussie" <br> 
 
 critere d'acceptation 5:<br> 
 
 ETANT DONNEE : que je souhaites consulter les activités a venir<br> 
+ET:  la liste des activités n'est pas vide <br> 
 QUAND : la directrice clique sur le bouton "consulter"<br> 
 ALORS : affichages des differents activités a venir<br> 
 
