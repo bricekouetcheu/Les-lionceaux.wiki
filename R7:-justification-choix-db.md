@@ -9,12 +9,7 @@ Parmi les plus connus SGBDR (système de gestion de base de données relationn
 * Oracle, 
 * Microsoft SQL Server.
 
- notre choix se porte uniquement sur SGBDR open source  et uniquement orienté **client/serveur**  dont MySQL, SQLite, MariaDB 
- 
- 
-Cependant, Pour le cas de notre projet, nous avons besoin d’une base de données relationnelle,  PostgreSQL reste intéressant  mais apporte comme inconvénient sa lourdeur en lecture. 
- De même ,  SQLite est utilisé pour les petits projets mais ne répond donc pas à la logique client-serveur.  
- 
- 
-Sachant que MariaDB est un clone de Mysql,  il  possède donc  les fonctionnalités de MySQL (MariaDB peut remplacer MySQL) . Ces deux SGBDR offrent les fonctionnalités recherchées dans notre projet et nous avons opté d’utiliser **Mysql**  car le nombre d’utilisateur reste faible et nous n'aurons qu'un petit volume de données à traiter. 
-
+ Par défaut, notre backend  Django vient avec une  BDD Sqlite3  mais qui est très rarement mis en production  parce que c’est une base de données de  développement ou de test . Cependant, notre choix s’est porté  uniquement sur le SGBDR open source  et orienté **client/serveur**  en l’instar de  MySQL, MariaDB et PostgreSQL.</br>
+Pour notre projet , nous avons choisi  PostgreSQL non seulement parce qu’elle est basée sur le modèle client-serveur classique  et  compatible avec notre backend Django.</br>
+Elle permet l'interaction multiple utilisateurs sans pertes  des données  contrairement  à la BD SQLite utilisée pour les petits projets mais qui ne répond pas à la logique client-serveur. c’est un SGBDR basé sur des fichiers,Il stocke les données dans un seul fichier, ce qui signifie qu'il est simple de le copier, de le stocker et de le partager mais en cas de données volumineuses , ça peut ralentir l’accessibilité du site .</br>
+ PostgreSQL reste intéressant pour l’'intégrité et la fiabilité des données mais aussi pour notre hébergement et déploiement   sur Heroku (plateforme d'hébergement gratuite en ligne ).
