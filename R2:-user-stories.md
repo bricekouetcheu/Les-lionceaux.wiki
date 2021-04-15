@@ -160,6 +160,9 @@ ALORS: Une autre page s'ouvre pour afficher l'article  <br>
 ET en cas d'erreur , la page affiche l'erreur 404 "not found"
 
 
+[ Maquettes blog](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
+
+
 
 
 
