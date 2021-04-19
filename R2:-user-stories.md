@@ -129,7 +129,6 @@ Disponibilité de la page d'accueil <br>
 
 critère d'acceptation 1:<br> 
 
-Critère d’acceptation :<br>
 ETANT DONNEE : que je souhaite ajouter un article dans le blog contenant le titre ,la description, l'auteur de l'article  et le lien de la page ,la date  et l'heure de création de l'article <br>
 QUAND : J' appuie sur le bouton "rédiger" <br>
 ALORS: Une section contenant des champs pour le titre ,la description, l'auteur et la date de création de l'article est crée   <br>
@@ -141,13 +140,13 @@ QUAND : J'appuie sur le bouton "publier" <br>
 ALORS: Une autre page s'ouvre pour afficher l'article  <br>
 ET en cas d'erreur ou champs vide, le bouton est désactivé  <br>
 
-critère d'acceptation 4:<br> 
+critère d'acceptation 3:<br> 
 
 ETANT DONNEE : que je souhaite modifier l'article publié <br>
 QUAND : J' appuie sur le bouton "modifier" <br>
 ALORS: Dans la section description , je peux mettre à jour les informations se trouvant dans l'article <br>
 
-critère d'acceptation 5:<br> 
+critère d'acceptation 4:<br> 
 
 ETANT DONNEE que l'article a été publié <br>
 Et que j’ai besoin de le supprimer  <br>
