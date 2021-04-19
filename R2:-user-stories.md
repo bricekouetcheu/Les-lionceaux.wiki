@@ -108,8 +108,8 @@ ALORS : affichages des differents activités a venir<br>
  
 
 ## Nadia Mbarushimana
-
-
+### User story
+ 
 Titre  : Gestion d’un blog 
 
  **Description** 
@@ -132,35 +132,28 @@ Disponibilité de la page d'accueil <br>
 **Scénario**
 
 Critère d’acceptation :<br>
-ETANT DONNEE : que je souhaite ajouter un article dans le blog
-ET : le titre ,la description, l'auteur de l'article  et le lien de la page <br>
-ET : la date  et l'heure de création de l'article <br>
+ETANT DONNEE : que je souhaite ajouter un article dans le blog contenant le titre ,la description, l'auteur de l'article  et le lien de la page ,la date  et l'heure de création de l'article <br>
 QUAND : J' appuie sur le bouton "rédiger" <br>
 ALORS: Une section contenant des champs pour le titre ,la description, l'auteur et la date de création de l'article est crée   <br>
 
-ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
-Et que je peux modifier mon article <br>
-QUAND : J'appuie sur le bouton "aperçu" <br>
+ETANT DONNEE : que je souhaite publier l'article rédigé <br>
+QUAND : J'appuie sur le bouton "publier" <br>
 ALORS: Une autre page s'ouvre pour afficher l'article  <br>
-en cas d'erreur ou champs vide, le bouton est désactivé
+ET en cas d'erreur ou champs vide, le bouton est désactivé  <br>
 
-ETANT DONNEE : que je souhaite modifier l'article <br>
+ETANT DONNEE : que je souhaite modifier l'article publié <br>
 QUAND : J' appuie sur le bouton "modifier" <br>
-ALORS: Dans la section description , elle peut mettre à jour les informations se trouvant dans l'article <br>
+ALORS: Dans la section description , je peux mettre à jour les informations se trouvant dans l'article <br>
 
-ETANT DONNEE que l'article existe <br>
-Et que J’ai besoin de le supprimer  <br>
+ETANT DONNEE que l'article a été publié <br>
+Et que j’ai besoin de le supprimer  <br>
 QUAND je clique sur le bouton "supprimer" <br>
 ALORS l'article et son contenu sera supprimées <br>
 
-ETANT DONNEE : que je souhaite voir un aperçu de l'article avant la publication <br>
-Et que je peux modifier mon article <br>
-QUAND : j' appuie sur le bouton "aperçu" <br>
-ALORS: Une autre page s'ouvre pour afficher l'article  <br>
-ET en cas d'erreur , la page affiche l'erreur 404 "not found"
-
+### Maquette 
 
 [ Maquettes blog](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
+
 
 
 
