@@ -6,8 +6,6 @@ Générale :
 
 **Titre** : « Faire la page de présentation du site de la crèche les lionceaux»
 
-
-
 **Description** :
 
 En tant que visiteur,
@@ -20,8 +18,6 @@ Quand un visiteur est sur la page d'accueil du site, il a un avis assez soutenu 
 
 Une barre de navigation contiendra les liens vers les pages: Accueil, Galerie Photo, Blog, Agenda, Projet pédagogique.
 Quand je fais un clic sur un lien ca me renvoie vers la page dédiée à celle-ci
-
-
 
 **Critères d’acceptances** :
 
@@ -47,6 +43,7 @@ Pour réaliser cette User Storie il faut comme librairies:
 * react
  ### capture
 ![](https://github.com/bricekouetcheu/Les-lionceaux/blob/master/cp1.PNG)
+********************************************************************************************************************************
 
 ## BRICE KOUETCHEU
 
@@ -104,13 +101,14 @@ ET:  la liste des activités n'est pas vide <br>
 QUAND : la directrice clique sur le bouton "consulter"<br> 
 ALORS : affichages des differents activités a venir<br> 
 
-
+***********************************************************************************************************************
  
 
 ## Nadia Mbarushimana
+
 ### User story
- 
-Titre  : Gestion d’un blog 
+
+**Titre  : Gestion d’un blog**
 
  **Description** 
 
@@ -155,12 +153,25 @@ ALORS l'article et son contenu sera supprimées <br>
 [ Maquettes blog](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
 
 
+### API utilisée
+
+Framework REST de Django pour le backend Django
+
+### Librairies utilisées 
+
+**Django**
+* pip install djangorestframework
+* pip install markdown
+* pip install django-filter  
+
+**Reactjs**
+* npm i -s react-dom
+* npm i -s react-router
+* npm i -s react-router-dom
+* npm i -s node-sass
 
 
-
-
-             
-***
+******************************************************************************************************************************
 ## Joel Yepgang
 
 Titre : « Pouvoir gérer une galerie photos»
