@@ -10,7 +10,7 @@
 
 les réunions sont planifier et structuré selon les horaires et disponibilités de chaque membre.<br>
 pour des travaux de recherches chaque collaborateurs veille à ramener une solution et une synthèse commune est effectué.<br>
-le choix tu responsable d'une présentation est effectué par tour de rôle<br>
+le choix du responsable de la  présentation du coaching est effectué par tour de rôle<br>
 
 
 
@@ -25,8 +25,8 @@ Pour que nous puissions avancé dans la réalisation de ce projet, nous devons:<
 # Fonctionnement du groupe pour le projet
 
 
-Jusqu'à present, pour réaliser le projet<br> le mercredi soir après un coaching<br>nous faisons une reunion sur les différentes remarques faites par la dame<br> nous nous répartissons les taches à faire avant différent coaching <br>nous tablons dessus le weekend avant le coaching <br> le mardi veille du coaching, nous passons en revu ce qu'il y avait encore à faire.<br>
-Si l'un des membres lors de la réalisation de sa tache à rencontrer des difficultés<br> nous travaillons tous dessus et nous afin de pouvoir avancer .
+Jusqu'à présent, pour la réalisation de notre projet, nous faisons chaque mercredi soir une réunion afin de remédier aux remarques faites par madame Van den Schrieck lors du coaching .<br> Nous nous répartissons les taches à faire avant différent coaching <br>nous tablons dessus le weekend avant le coaching <br>Tous les mardis veille du coaching, nous passons en revu ce quia été fait et ce qu'il reste à faire.<br>
+Si l'un des membres lors de la réalisation de sa tache à rencontrer des difficultés<br> nous travaillons tous dessus afin de pouvoir avancer .
 
 
 # Résolutions Prises par le groupe
