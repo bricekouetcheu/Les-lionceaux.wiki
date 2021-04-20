@@ -24,3 +24,6 @@
 
 ***
 ![Parents](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Parents.JPG)
+
+***
+![Blog](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
