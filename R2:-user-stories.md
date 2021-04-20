@@ -37,10 +37,10 @@ Je reçois un message d’erreur NOT FOUND 404<br>
 
 
 Pour réaliser cette User Storie il faut comme librairies:
-* react-dom
-* react-router-dom
-* sass
-* react
+* react-dom (ReactDom, 
+* react-router-dom(BrowserRouter, Switch, Route) pour faire le routage et la navigation entre les différentes pages du site
+* node-sass pour le style de la page
+* react(React)  
  ### capture
 ![](https://github.com/bricekouetcheu/Les-lionceaux/blob/master/cp1.PNG)
 ********************************************************************************************************************************
