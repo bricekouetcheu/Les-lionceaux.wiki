@@ -226,7 +226,7 @@ Alors je supprime la ou les photos sélectionnées
 
 ### Maquette 
 
-[ Maquettes blog](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
+[ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Galerie%20Photo.JPG)
 
 
 ### API utilisée
