@@ -23,6 +23,10 @@ Quand je fais un clic sur un lien ca me renvoie vers la page dédiée à celle-c
 
 **Scénario**:
 
+
+Etant donnée que je suis soit un parent, une accueillante 
+ ou la directrice, je sais me connecté à mon espace personnel lorsque je clique sur le bouton "Se connecter"<br>
+Et je sais me déconnecter lorsque j'ai terminer en cliquant sue le bouton "Déconnexion"br><br>
 Étant donnée que je suis un  visiteur  sur la page de présentation du site je sais avoir une vue d’ensemble sur le cadre qu’offre la crèche <br>
 Et je sais voir des photos de la crèches<br>
 Et je sais voir le blog<br>
@@ -37,10 +41,12 @@ Je reçois un message d’erreur NOT FOUND 404<br>
 
 
 Pour réaliser cette User Storie il faut comme librairies:
-* react-dom (ReactDom, 
+* react-dom (ReactDom)
 * react-router-dom(BrowserRouter, Switch, Route) pour faire le routage et la navigation entre les différentes pages du site
 * node-sass pour le style de la page
 * react(React)  
+
+![maquette](https://raw.githubusercontent.com/bricekouetcheu/Les-lionceaux/joel/maquettes/HomePage.JPG)
  ### capture
 ![](https://github.com/bricekouetcheu/Les-lionceaux/blob/master/cp1.PNG)
 ********************************************************************************************************************************
