@@ -1,1 +1,1 @@
-Welcome to the Les-lionceaux wiki!
+Bienvenue sur le site Les-lionceaux wiki!
