@@ -223,3 +223,25 @@ Quand je clique sur le bouton supprimé de galerie <br>
 Alors je supprime la ou les photos sélectionnées 
 * en cas de réussite l'image est supprimé de la page voir du serveur de DB ou de la db
 * en cas d'erreur un aperçu de l'image reste disponible
+
+### Maquette 
+
+[ Maquettes blog](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
+
+
+### API utilisée
+
+Framework REST de Django pour le backend Django
+
+### Librairies utilisées 
+
+**Django**
+* pip install djangorestframework
+* pip install markdown
+* pip install django-filter  
+
+**Reactjs**
+* npm i -s react-dom
+* npm i -s react-router
+* npm i -s react-router-dom
+* npm i -s node-sass
