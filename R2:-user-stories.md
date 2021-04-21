@@ -46,9 +46,9 @@ Pour réaliser cette User Storie il faut comme librairies:
 * node-sass pour le style de la page
 * react(React)  
 
-![maquette](https://raw.githubusercontent.com/bricekouetcheu/Les-lionceaux/joel/maquettes/HomePage.JPG)
+<a href='https://raw.githubusercontent.com/bricekouetcheu/Les-lionceaux/joel/maquettes/HomePage.JPG)'>maquette home page</a>
  ### capture
-![](https://github.com/bricekouetcheu/Les-lionceaux/blob/master/cp1.PNG)
+<a href='https://github.com/bricekouetcheu/Les-lionceaux/blob/master/cp1.PNG'> home page</a>
 ********************************************************************************************************************************
 
 ## BRICE KOUETCHEU
