@@ -215,7 +215,8 @@ Et que j'ai un accès à mon espace personnel (Directrice)<br>
 Quand je clique sur le bouton galerie<br>
 Alors j'ai un accès aux différentes fonctionnalités (ajouter , télécharger et supprimer) <br><br>
 Quand je clique sur ajouter de galerie <br>
-Alors je suis redirigé vers un support de stockage local ou externe pour uploader une ou plusieurs photos :
+Alors je suis redirigé vers un support de stockage local ou externe pour uploader une ou plusieurs photos. elles doivent être disponibles par album et selon la date et l'heure d'ajout:
+
  * en cas de réussite les image correspondantes apparaitrons sur la page galerie du site web <br>
 * en cas d'erreur vous êtes notifier ( veuillez choisir un support enfin d'uploader)<br><br>
 
@@ -223,7 +224,7 @@ Quand je clique sur le bouton télécharger de galerie <br>
 Alors je peux télécharger des photos sur un support<br><br>
 Quand je clique sur le bouton supprimé de galerie <br>
 Alors je supprime la ou les photos sélectionnées 
-* en cas de réussite l'image est supprimé de la page voir du serveur de DB ou de la db
+* en cas de réussite l'image est supprimé de la galerie
 * en cas d'erreur un aperçu de l'image reste disponible
 
 ### Maquette 
