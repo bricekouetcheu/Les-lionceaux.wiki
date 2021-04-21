@@ -24,6 +24,10 @@ https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sq
 * [https://djangostars.com/blog/rest-apis-django-development/](https://djangostars.com/blog/rest-apis-django-development/)
 * [https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web/6817216-identifiez-les-avantages-d-une-api-rest](https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web/6817216-identifiez-les-avantages-d-une-api-rest)
 
+## documentation api
+
+* [https://drf-yasg2.readthedocs.io/en/latest/](https://drf-yasg2.readthedocs.io/en/latest/)
+
 ## US
 
 https://www.all4test.fr/blog-du-testeur/criteres-dacceptation-objectifs-formats-best-practice/#:~:text=%20Principaux%20objectifs%20des%20critères%20d’acceptation%20%201,communication.%20Les%20critères%20d’acceptation%20synchronisent%20les...%20More
