@@ -161,7 +161,7 @@ Et que j’ai besoin de le supprimer  <br>
 QUAND je clique sur le bouton "supprimer" <br>
 ALORS l'article et son contenu sera supprimées <br>
 
-### Maquette 
+### Maquette du blog pour la directrice 
 
 ![maquette du blog vue directrice](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
 
