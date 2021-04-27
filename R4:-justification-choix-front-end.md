@@ -33,4 +33,4 @@ Comparé à Angular , ReactJS est beaucoup plus léger et facilite l'apprentissa
 
 
 ## Structure du projet 
-<a href ="https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/img/schema%20react.PNG">schema projet</a>
+![architecture react](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/img/schema%20react.PNG)
