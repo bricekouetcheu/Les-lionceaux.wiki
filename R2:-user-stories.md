@@ -126,7 +126,7 @@ En tant que directrice, j’aimerais mettre à disposition des parents un blog a
  
 **Règles métiers** :
 
-Implémentation d’une page  web  qui contiendra des conseils sur l’enfance  ainsi que les éphémérides  sur la crèche .   Cette page doit contenir un champ texte qu’on peut éditer ou supprimer  grâce à  différents boutons qui permettent de modifier , ajouter  et supprimer  les informations  .
+Implémentation d’une page  web  qui contiendra des conseils sur l’enfance  .   Cette page doit contenir un champ texte qu’on peut éditer ou supprimer  grâce à  différents boutons qui permettent de modifier , ajouter  et supprimer  les informations  .
 Ces informations pourront par la suite être sauvegardées  et  adaptées dans le blog .
 
 **Prérequis** :  <br>
@@ -170,8 +170,9 @@ ALORS l'article et son contenu sera supprimées <br>
 
 Framework REST de Django pour le backend Django
 
-* https:///api/blog/
+* https://api/blog/
 * https://api/blog/1/
+
 GET
 ​/blog​/blog_list
 
