@@ -163,7 +163,7 @@ ALORS l'article et son contenu sera supprimées <br>
 
 ### Maquette 
 
-[ Maquettes blog](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
+![maquette du blog vue directrice](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
 
 
 ### API utilisée
