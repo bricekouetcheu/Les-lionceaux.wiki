@@ -229,7 +229,7 @@ Alors je supprime la ou les photos sélectionnées
 
 ### Maquette 
 
-[ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Galerie%20Photo.JPG)
+![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Galerie%20Photo.JPG)
 
 
 ### API utilisée
