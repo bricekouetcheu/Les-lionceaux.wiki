@@ -170,12 +170,38 @@ ALORS l'article et son contenu sera supprimées <br>
 
 Framework REST de Django pour le backend Django
 
+* https:///api/blog/
+* https://api/blog/1/
+GET
+​/blog​/blog_list
+
+POST
+​/blog​/
+blog_create
+
+GET
+​/blog​/{id}​/
+blog_read
+
+PUT
+​/blog​/{id}​/
+blog_update
+
+PATCH
+​/blog​/{id}​/
+blog_partial_update
+
+DELETE
+​/blog​/{id}​/
+blog_delete
+
+
 ### Librairies utilisées 
 
 **Django**
-* pip install djangorestframework
-* pip install markdown
-* pip install django-filter  
+* djangorestframework
+* markdown
+* django-filter  
 
 **Reactjs**
 * react-dom
