@@ -178,10 +178,10 @@ Framework REST de Django pour le backend Django
 * pip install django-filter  
 
 **Reactjs**
-* npm i -s react-dom
-* npm i -s react-router
-* npm i -s react-router-dom
-* npm i -s node-sass
+* react-dom
+* react-router
+* react-router-dom
+* node-sass
 
 
 ******************************************************************************************************************************
