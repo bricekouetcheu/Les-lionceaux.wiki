@@ -102,8 +102,7 @@ ETANT DONNEE : que je souhaites consulter les activités a venir<br>
 ET:  la liste des activités n'est pas vide <br> 
 QUAND : la directrice clique sur le bouton "consulter"<br> 
 ALORS : affichages des differents activités a venir<br> 
-
-<a href="https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Agenda.JPG"> maquette correspondante</a>
+![maquette agenda](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Agenda.JPG)
 
 ***********************************************************************************************************************
  
