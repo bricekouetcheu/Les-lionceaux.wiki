@@ -1,3 +1,5 @@
+# Choix de l'API
+
 API est une abréviation et signifie Application Programming Interface (ou interface de programmation d’application, en français). c’est un moyen de communication entre deux logiciels, que ce soit entre différents composants d’une application ou entre deux applications différentes.
 
 on en distingue deux grands types qui sont les API REST (representational State Transfer ) et les API SOAP (simple Object Access Protocol).
@@ -25,5 +27,13 @@ son principal avantage est il bénéficie d'une couche de sécurité et de confi
 
 Dans le cadre de notre projet nous avons donc décider de mettre en place une API REST pour sa nature plus légère et plus flexible
 
+ 
+# Documentation de l'API 
+
+ Malgréqu'il existe plusieurs framework pour documenter notre api notamment Wrapper , Swagger et autres .
+Notre choix s'est orienté vers Swagger qui le plus grand framework pour la conception d'API utilisant un langage commun et permettant le développement tout au long du cycle de vie de l'API, y compris la documentation, la conception, les tests et le déploiement.
+
+
+ 
 
 
