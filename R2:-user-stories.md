@@ -258,6 +258,8 @@ Alors je supprime la ou les photos sélectionnées
 
 Framework REST de Django pour le backend Django
 
+* "http://api/galerie/?format=api",
+
 ### Librairies utilisées 
 
 **Django**
