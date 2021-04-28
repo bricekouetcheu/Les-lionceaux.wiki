@@ -18,7 +18,11 @@ googledoc ( partage document)<br/>
 
 ## Maquette
 
-Pencil <br/>
+Pencil <br/> 
+
+## architecture DB
+
+visual Paradigm
 
 ## autres outils
 
