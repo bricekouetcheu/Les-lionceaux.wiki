@@ -23,14 +23,10 @@ Quand je fais un clic sur un lien ca me renvoie vers la page dédiée à celle-c
 
 **Scénario**:
 
-
-Etant donnée que je suis soit un parent, une accueillante 
- ou la directrice, je sais me connecté à mon espace personnel lorsque je clique sur le bouton "Se connecter"<br>
-Et je sais me déconnecter lorsque j'ai terminer en cliquant sue le bouton "Déconnexion"br><br>
 Étant donnée que je suis un  visiteur  sur la page de présentation du site je sais avoir une vue d’ensemble sur le cadre qu’offre la crèche <br>
-Et je sais voir des photos de la crèches<br>
-Et je sais voir le blog<br>
-Et je sais voir le projet pédagogique de la crèche <br>
+Et je sais voir l'onglet qui mène à la galerie photo de la crèches<br>
+Et je sais voir l'onglet qui mène au blog<br>
+Et je sais voir l'onglet qui mène au projet pédagogique de la crèche <br>
 Et je sais aussi avoir le contact de la crèche<br>
 Quand je clique sur l’onglet Home<br><br>
 Ce qu'il se passe en cas d'erreur:<br>
