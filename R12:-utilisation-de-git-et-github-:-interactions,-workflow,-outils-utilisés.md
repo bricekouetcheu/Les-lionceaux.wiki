@@ -1,29 +1,29 @@
 
 ## IDE 
 
-Pycharm  ( backend)
-Visual Code ( Frontend)
+Pycharm  ( backend) <br/>
+Visual Code ( Frontend)<br/>
 
 ## Versionning
 
-Github 
-Git
+Github <br/>
+Git <br/>
 
 ## Intéraction 
 
-Discord
-Teams
-outlook ( organisation réunion)
-googledoc ( partage document)
+Discord<br/>
+Teams<br/>
+outlook ( organisation réunion)<br/>
+googledoc ( partage document)<br/>
 
 
 
-Trello (organisation des tâches)
-clockify ( gestions du temps)
+Trello (organisation des tâches)<br/>
+clockify ( gestions du temps)<br/>
 
 
 ## Maquette
 
-Pencil
+Pencil <br/>
 
 
