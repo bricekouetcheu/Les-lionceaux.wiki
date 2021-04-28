@@ -30,7 +30,7 @@ Dans le cadre de notre projet nous avons donc décider de mettre en place une AP
  
 # Documentation de l'API 
 
- Malgréqu'il existe plusieurs framework pour documenter notre api notamment Wrapper , Swagger et autres .
+ Malgré qu'il existe plusieurs frameworks pour documenter notre api notamment RAML, APIBlueprint, Summation, Wrapper , Swagger et autres .
 Notre choix s'est orienté vers Swagger qui le plus grand framework pour la conception d'API utilisant un langage commun et permettant le développement tout au long du cycle de vie de l'API, y compris la documentation, la conception, les tests et le déploiement.
 
 
