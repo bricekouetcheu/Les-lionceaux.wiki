@@ -34,8 +34,11 @@ Dans le cadre de notre projet nous avons donc décider de mettre en place une AP
 Notre choix s'est orienté vers **Swagger** qui le plus grand framework pour la conception d'API utilisant un langage commun et permettant le développement tout au long du cycle de vie de l'API, y compris la documentation, la conception, les tests et le déploiement.
 Il peut être utilisé avec succès pour les tests d'API et la correction des bug.
 
-Nous l'avons également choisi parce qu'il offre un ensemble d'outils  comme **Swagger Inspector** qui nous a permis 
-de tester et générer automatiquement la documentation OpenAPI .
+Nous l'avons également choisi parce qu'il offre un ensemble d'outils  comme: 
+* **Swagger Inspector** qui nous a permis 
+de tester et générer automatiquement la documentation OpenAPI 
+* **Swagger Editor**  permet d'écrire de la documentation sur l'API, de concevoir et de décrire de nouvelles API et de modifier celles existantes
+
 
 
  
