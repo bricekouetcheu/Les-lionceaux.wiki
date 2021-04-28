@@ -39,7 +39,7 @@ Nous l'avons également choisi parce qu'il offre un ensemble d'outils  comme:
 de tester et générer automatiquement la documentation OpenAPI 
 * **Swagger Editor**  permet d'écrire de la documentation sur l'API, de concevoir et de décrire de nouvelles API et de modifier celles existantes
 
-
+![Apidoc](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/apidoc.png)
 
  
 
