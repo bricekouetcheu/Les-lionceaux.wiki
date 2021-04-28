@@ -28,10 +28,14 @@ son principal avantage est il bénéficie d'une couche de sécurité et de confi
 Dans le cadre de notre projet nous avons donc décider de mettre en place une API REST pour sa nature plus légère et plus flexible
 
  
-# Documentation de l'API 
+# Documentation de l'API : SWAGGER 
 
  Malgré qu'il existe plusieurs frameworks pour documenter notre api notamment RAML, APIBlueprint, Summation, Wrapper , Swagger et autres .
-Notre choix s'est orienté vers Swagger qui le plus grand framework pour la conception d'API utilisant un langage commun et permettant le développement tout au long du cycle de vie de l'API, y compris la documentation, la conception, les tests et le déploiement.
+Notre choix s'est orienté vers **Swagger** qui le plus grand framework pour la conception d'API utilisant un langage commun et permettant le développement tout au long du cycle de vie de l'API, y compris la documentation, la conception, les tests et le déploiement.
+Il peut être utilisé avec succès pour les tests d'API et la correction des bug.
+
+Nous l'avons également choisi parce qu'il offre un ensemble d'outils  comme **Swagger Inspector** qui nous a permis 
+de tester et générer automatiquement la documentation OpenAPI .
 
 
  
