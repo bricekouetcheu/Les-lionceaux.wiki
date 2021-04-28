@@ -56,7 +56,7 @@ En tant que directrice, j’aimerais gérer un agenda afin de planifier les acti
 
 
 Règles métiers :
-un petit formulaire contenant les informations de l’activité apparait quand je tape sur le bouton « ajouter une nouvelle activite »<br>
+lorsqu'on rentre dans la page Agenda depuis le home page ,un petit formulaire contenant les informations de l’activité apparait quand je tape sur le bouton « ajouter une nouvelle activite »<br>
 une liste des activités a venir apparait lorsque je clique sur le bouton « consulter l’agenda »<br>
 **Prérequis** :  <br>
 Mise en place de la base de données <br>
