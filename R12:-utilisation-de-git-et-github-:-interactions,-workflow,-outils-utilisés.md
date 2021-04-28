@@ -1,33 +1,33 @@
 
 ## IDE 
 
-Pycharm  ( backend) <br/>
-Visual Code ( Frontend)<br/>
+* Pycharm  ( backend) <br/>
+* Visual Code ( Frontend)<br/>
 
 ## Versionning
 
-Github <br/>
-Git <br/>
+* Github <br/>
+* Git <br/>
 
 ## Intéraction 
 
-Discord<br/>
-Teams<br/>
-outlook ( organisation réunion)<br/>
-googledoc ( partage document)<br/>
+* Discord<br/>
+* Teams<br/>
+* outlook ( organisation réunion)<br/>
+* googledoc ( partage document)<br/>
 
 ## Maquette
 
-Pencil <br/> 
+* Pencil <br/> 
 
 ## architecture DB
 
-visual Paradigm
+* visual Paradigm
 
 ## autres outils
 
-Trello (organisation des tâches)<br/>
-clockify ( gestions du temps)<br/>
+* Trello (organisation des tâches)<br/>
+* clockify ( gestions du temps)<br/>
 
 
 
