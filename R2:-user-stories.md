@@ -260,6 +260,9 @@ Framework REST de Django pour le backend Django
 
 * "http://api/galerie/?format=api",
 
+1.  Delete : http://api/galerie/{id}/
+2.  GET http://api/galerie/{id}/
+
 ### Librairies utilisées 
 
 **Django**
