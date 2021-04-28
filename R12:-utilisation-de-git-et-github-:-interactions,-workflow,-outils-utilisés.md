@@ -16,14 +16,16 @@ Teams<br/>
 outlook ( organisation réunion)<br/>
 googledoc ( partage document)<br/>
 
+## Maquette
 
+Pencil <br/>
+
+## autres outils
 
 Trello (organisation des tâches)<br/>
 clockify ( gestions du temps)<br/>
 
 
-## Maquette
 
-Pencil <br/>
 
 
