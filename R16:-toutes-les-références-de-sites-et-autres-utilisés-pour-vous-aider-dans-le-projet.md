@@ -28,6 +28,7 @@ https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sq
 
 * [https://drf-yasg2.readthedocs.io/en/latest/](https://drf-yasg2.readthedocs.io/en/latest/)
 * [https://swagger.io/](https://swagger.io/)
+* https://dev.to/dianamaltseva8/why-use-swagger-for-creating-and-documenting-apis-115l
 
 ## US
 
