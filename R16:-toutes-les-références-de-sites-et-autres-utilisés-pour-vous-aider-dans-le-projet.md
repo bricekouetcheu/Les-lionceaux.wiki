@@ -27,6 +27,7 @@ https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sq
 ## documentation api
 
 * [https://drf-yasg2.readthedocs.io/en/latest/](https://drf-yasg2.readthedocs.io/en/latest/)
+* [https://swagger.io/](https://swagger.io/)
 
 ## US
 
