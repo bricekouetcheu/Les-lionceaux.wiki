@@ -6,8 +6,17 @@
 
 ## Versionning
 
-* Github <br/>
+* Github <br/> 
+
+Workflow : 
+nous avons à disposition une branche master et quatre branches. 
+Chaque branche est crée pour chaque membre de l'équipe  qui  servira à gérer ses propres versions par commit  . 
+         
+
+
 * Git <br/>
+
+ 
 
 ## Intéraction 
 
