@@ -15,6 +15,8 @@ Pour notre cas , nous avons  une seule branche master et quatre branches .
 Chaque branche est crée pour chaque membre de l'équipe  qui  servira recevoir régulièrement ses commits  . 
 Dès que le travail est suffisamment avancé voir terminé ,  il sera plus facile depuis une branche, de faire un diff avec master et d’ouvrir une pull-request  et  un autre membre doit validé un pull-request. Une fois que la pull-request est validée, la branche est mergée dans master ce qui signifie que le tout est déployé en production. 
 Seule notre branche master peut être déployé en production. 
+
+![model workflow](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/workflow.png)
         
 
 ## Intéraction 
