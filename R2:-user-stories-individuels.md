@@ -158,8 +158,8 @@ ALORS l'article et son contenu sera supprimées <br>
 
 ### Maquette du blog pour la directrice 
 ![maquette blog 1](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog_1.png)
-![maquette du blog vue directrice](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
 ![maquette blog 2](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog_2.png)
+![maquette du blog vue directrice](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/blog.png)
 
 
 ### API utilisée
