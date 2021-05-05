@@ -41,6 +41,37 @@ de tester et générer automatiquement la documentation OpenAPI
 
 ![Apidoc](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/apidoc.png)
 
+#  ENDPOINT
+
+**blog** 
+
+"http://127.0.0.1:8001/api/blog/"
+
+**galerie** 
+
+Permet d'afficher la galerie photo des activités de la crèche 
+"http://127.0.0.1:8001/api/galerie/"
+
+**utilisateur**
  
+Concerne tout les utilisateurs susceptible de se connecter
+"http://127.0.0.1:8001/api/utilisateur/",
+ 
+**parent**
 
+Permet d'afficher les parents inscrits à la crèche 
+ "http://127.0.0.1:8001/api/parent/",
 
+**enfant**
+
+Permet d'afficher les enfants inscrits à la crèche 
+     "http://127.0.0.1:8001/api/enfant/",
+**groupe**
+
+Permet d'afficher les deux groupes auxquels l'enfant appartient à la crèche 
+     "http://127.0.0.1:8001/api/groupe/",
+
+**album**
+
+Permet d'afficher les différents Albums photos se trouvant dans galérie .
+    "http://127.0.0.1:8001/api/album/"
