@@ -255,7 +255,10 @@ Alors je supprime l'album sélectionner<br>
 
 ### Maquette 
 
-![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Galerie%20Photo.JPG)
+![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/galeriePhoto.JPG)
+![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/modifierGalerie.JPG)
+![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/ajoutAlbum.JPG)
+
 
 
 ### API utilisée
