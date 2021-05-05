@@ -103,7 +103,8 @@ ET:  la liste des activités n'est pas vide <br>
 QUAND : la directrice clique sur le bouton "consulter"<br> 
 ALORS : affichages des differents activités a venir<br>
 
-URL utilisé pour la realisation 
+URL utilisé pour la realisation `b`
+https://ej2.syncfusion.com/react/documentation/api/accordion/overview/
 ![agenda](https://github.com/bricekouetcheu/Les-lionceaux/blob/master/maquettes/Capture.PNG)
 
 ***********************************************************************************************************************
