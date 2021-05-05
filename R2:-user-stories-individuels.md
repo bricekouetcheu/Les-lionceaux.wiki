@@ -104,7 +104,7 @@ QUAND : la directrice clique sur le bouton "consulter"<br>
 ALORS : affichages des differents activités a venir<br>
 
 URL utilisé pour la realisation 
-![maquette agenda](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Agenda.JPG)
+![agenda](https://github.com/bricekouetcheu/Les-lionceaux/blob/master/maquettes/Capture.PNG)
 
 ***********************************************************************************************************************
  
