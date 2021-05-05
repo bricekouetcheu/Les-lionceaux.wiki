@@ -266,30 +266,26 @@ Alors je supprime l'album sélectionner<br>
 Framework REST de Django pour le backend Django
 
 * https://api/galerie/
-* https://api/galerie/2/
+* https://api/galerie/2/ <br><br>
 
-GET
-​/galerie/galerie_list
+**galerie_list** <br>
+GET​/galerie/ 
+**galerie create** <br>
+POST​/galerie​/
 
-POST
-​/galerie​/
-galerie create
+**galerie_read** <br>
+GET/galerie/{id}​/
 
-GET
-​/galerie/{id}​/
-galerie_read
+**galerie_update** <br>
+PUT​/galerie/{id}​/
 
-PUT
-​/galerie/{id}​/
-galerie_update
+**galerie_partial_update** <br>
+PATCH​/galerie​/{id}​/
 
-PATCH
-​/galerie​/{id}​/
-galerie_partial_update
 
-DELETE
-​/galerie/{id}​/
-galerie_delete
+**galerie_delete** <br>
+DELETE/galerie/{id}​/
+
 
 ### Librairies utilisées 
 
