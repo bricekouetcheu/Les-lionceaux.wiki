@@ -239,19 +239,19 @@ Scénario:<br><br>
 Etant donné que je suis sur la page de connexion <br>
 Et que j'ai un accès à mon espace personnel (Directrice)<br> 
 Quand je clique sur le bouton galerie<br>
-Alors j'ai un accès aux différentes fonctionnalités (ajouter , télécharger et supprimer) <br><br>
+Alors j'ai un accès aux différentes fonctionnalités (sélectionner une galerie pour effectuer une suppression ou la modifier)<br><br>
 Quand je clique sur ajouter de galerie <br>
-Alors je suis redirigé vers un support de stockage local ou externe pour uploader une ou plusieurs photos. elles doivent être disponibles par album et selon la date et l'heure d'ajout:
+Alors je peux sélectionner un album existant, modifier son contenu, le supprimer <br>
+Alors je peux ajouter des photo dans un album puis effectuer la sauvegarde.<br>
+  * en cas de réussite les images correspondantes apparaitrons  dans galerie photo correspondante sur le site web au format <br>
+  * en cas d'erreur , je peux créer un nouvel album où je peux attribuer un titre puis le sauvegarder.<br><br>
 
- * en cas de réussite les image correspondantes apparaitrons sur la page galerie du site web <br>
-* en cas d'erreur vous êtes notifier ( veuillez choisir un support enfin d'uploader)<br><br>
-
-Quand je clique sur le bouton télécharger de galerie <br>
-Alors je peux télécharger des photos sur un support<br><br>
+Quand je clique sur le bouton télécharger galerie <br>
+Alors je peux télécharger des photos depuis un support et le stocké dans un album spécifique<br><br>
 Quand je clique sur le bouton supprimé de galerie <br>
-Alors je supprime la ou les photos sélectionnées 
-* en cas de réussite l'image est supprimé de la galerie
-* en cas d'erreur un aperçu de l'image reste disponible
+Alors je supprime l'album sélectionner<br> 
+* en cas de réussite l'album est supprimé de la galerie
+* en cas d'erreur un aperçu de l'album et de son contenu reste disponible
 
 ### Maquette 
 
@@ -262,10 +262,31 @@ Alors je supprime la ou les photos sélectionnées
 
 Framework REST de Django pour le backend Django
 
-* "http://api/galerie/?format=api",
+* https://api/galerie/
+* https://api/galerie/2/
 
-1.  Delete : http://api/galerie/{id}/
-2.  GET http://api/galerie/{id}/
+GET
+​/galerie/galerie_list
+
+POST
+​/galerie​/
+galerie create
+
+GET
+​/galerie/{id}​/
+galerie_read
+
+PUT
+​/galerie/{id}​/
+galerie_update
+
+PATCH
+​/galerie​/{id}​/
+galerie_partial_update
+
+DELETE
+​/galerie/{id}​/
+galerie_delete
 
 ### Librairies utilisées 
 
