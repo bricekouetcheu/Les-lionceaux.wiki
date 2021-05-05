@@ -66,6 +66,7 @@ Permet d'afficher les parents inscrits à la crèche
 
 Permet d'afficher les enfants inscrits à la crèche 
      "http://127.0.0.1:8001/api/enfant/",
+
 **groupe**
 
 Permet d'afficher les deux groupes auxquels l'enfant appartient à la crèche 
