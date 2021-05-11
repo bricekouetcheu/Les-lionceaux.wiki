@@ -21,12 +21,6 @@ Pour l'automatisation de l'API nous avons utilisé le logiciel POSTMAN:
 le but ici est lorsque nous lançons la collection (Run collection) que nous puissions de façon automatique lancé tous les tests prévu. 
 
 
-
-
-### Test d'intégration
-
-
-
 ### end to end
 
 https://crechesite.herokuapp.com/api/blog/,<br/>
