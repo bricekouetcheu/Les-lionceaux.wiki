@@ -9,7 +9,7 @@ Ce module définit les tests selon une approche basée sur des classes dans tous
 ### Couverture du code 
 
 Après avoir effectué les tests unitaires, nous avons voulu mesurer la partie du code testé  par la mise en place d’un outil Coverage qui permet de surveiller quelles parties de code testées.
-Grâce à une librairie unittest installée par défaut dans le Framework Django qui permet de lancer les tests écrits.
+Grâce à une librairie Unittest installée par défaut dans le Framework Django qui permet de lancer les tests écrits.
 
 
 ### Automatisation de l'API
