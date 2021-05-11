@@ -17,6 +17,7 @@ https://www.ganatan.com/tutorials/django-avec-angular<br>
 https://openclassrooms.com/fr/courses/4425076-decouvrez-le-framework-django<br>
 ## Base de données
 https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sqlite
+[https://docs.djangoproject.com/fr/3.2/topics/security/](https://docs.djangoproject.com/fr/3.2/topics/security/)
 
 ## Api
 
