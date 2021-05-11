@@ -200,17 +200,23 @@ blog_delete
 ### Librairies utilisées 
 
 **Django**
+
 * djangorestframework
 * markdown
 * django-filter  
+* django-storages
 
 **Reactjs**
+
+* react
 * react-dom
-* react-router
+* react-redux
 * react-router-dom
 * node-sass
-
-
+* react-scripts
+* react-validation
+* redux
+ 
 ******************************************************************************************************************************
 ## Joel Yepgang
 
