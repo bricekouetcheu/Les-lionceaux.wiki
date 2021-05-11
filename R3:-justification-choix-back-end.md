@@ -13,7 +13,8 @@ Nous l’avons également choisi pour sa popularité ce qui nous garantit un sup
  
 
 
-
+![structure](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/structure%20Backend.JPG)
+![procfile](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/profile.JPG)
 
 
 
