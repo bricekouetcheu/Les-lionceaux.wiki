@@ -2,7 +2,10 @@
  
 Par mesure de sécurité de l’application, nous entendons la confidentialité des données échangées, leur intégrité et l’authentification.
 
-Pour pallier tous les problèmes de sécurité, nous avons opté de migrer nos données sur une base de données PostgreSQL se trouvant dans le cloud Amazon Web Services (AWS) 
+Pour pallier tous les problèmes de sécurité, nous avons utilisé un framework Django qui 
+
+
+nous avons opté de migrer nos données sur une base de données PostgreSQL se trouvant dans le cloud Amazon Web Services (AWS) 
 
 AWS est la plateforme cloud la plus complète conçu pour permettre aux fournisseurs d'applications d'héberger rapidement et de manière sécurisée les applications.
 
