@@ -45,13 +45,52 @@ Nous avons pris comme résolution:<br>
 
 # Outils
 
-Pour notre Frontend, nous avons utilisé: 
-  
-* **Webstorm** comme IDE pour exécuter les différents codes liés à notre Frontend
+Pour notre Frontend, nous avons utilisé: <br/>
 
-* **React** que nous avons installé via le terminal de l'IDE Webstorm comme Framework Frontend 
+ "axios": "^0.21.1",
+    "moment": "^2.29.1",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-redux": "^7.2.3",
+    "react-router-dom": "^5.2.0",
+    "react-scripts": "4.0.3",
+    "react-validation": "^3.0.7",
+    "redux": "^4.0.5",
+    "redux-thunk": "^2.3.0",
+    "simple-react-lightbox": "^3.6.6",
+    "sweetalert2": "^10.16.6",
+    "validator": "^13.5.2",
+    "web-vitals": "^1.1.1"
 
-* **Git** via le terminal de l'IDE webstorm
+Pour le Backend , nous avons installé : <br/>
 
+Django==3.2
+Pillow==8.2.0
+django-autoslug==1.9.8
+django-admin-interface==0.12.0
+django-admin-generator==2.2.0
 
+**postgres client**
+
+psycopg2-binary
+
+**deploy heroku**
+gunicorn==20.0.4
+
+**autres**
+coverage==5.5
+pep8==1.7.1
+pylint==2.8.2
+	
+**API**
+djangorestframework==3.12.2
+django-filter==2.3.0
+drf_yasg2==1.19.4
+django-cors-headers==3.4.0
+
+**Storage**
+django-storages==1.8
+boto3==1.10.37
+filebrowser-safe==0.5.0
+filetype==1.0.5
 
