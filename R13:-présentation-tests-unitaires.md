@@ -20,3 +20,12 @@ Grâce à une librairie unittest installée par défaut dans le Framework Django
 
 ### end to end
 
+https://crechesite.herokuapp.com/api/blog/",
+https://crechesite.herokuapp.com/api/galerie/",
+https://crechesite.herokuapp.com/api/utilisateur/",
+https://crechesite.herokuapp.com/api/parent/",
+https://crechesite.herokuapp.com/api/enfant/",
+https://crechesite.herokuapp.com/api/groupe/",
+https://crechesite.herokuapp.com/api/album/"
+
+
