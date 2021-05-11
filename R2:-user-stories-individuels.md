@@ -246,25 +246,25 @@ Scénario:<br><br>
 Etant donné que je suis sur la page de connexion <br>
 Et que j'ai un accès à mon espace personnel (Directrice)<br> 
 Quand je clique sur le bouton galerie<br>
-Alors j'ai un accès aux différentes fonctionnalités (sélectionner une galerie pour effectuer une suppression ou la modifier)<br><br>
-Quand je clique sur ajouter de galerie <br>
+Alors j'ai un accès aux différentes fonctionnalités (sélectionner un Album pour effectuer une suppression ou la modifier)<br><br>
+Quand je clique sur ajouter un Album <br>
 Alors je peux sélectionner un album existant, modifier son contenu, le supprimer <br>
 Alors je peux ajouter des photo dans un album puis effectuer la sauvegarde.<br>
-  * en cas de réussite les images correspondantes apparaitrons  dans galerie photo correspondante sur le site web au format <br>
+  * en cas de réussite les images correspondantes apparaitrons  dans l'album photo correspondante <br>
   * en cas d'erreur , je peux créer un nouvel album où je peux attribuer un titre puis le sauvegarder.<br><br>
 
-Quand je clique sur le bouton télécharger galerie <br>
-Alors je peux télécharger des photos depuis un support et le stocké dans un album spécifique<br><br>
-Quand je clique sur le bouton supprimé de galerie <br>
+Quand je sélectionne un Album de la galerie <br>
+Alors je peux télécharger des photos depuis un support et le stocké dans cet album <br><br>
+Quand je clique sur le bouton supprimé d'un Album <br>
 Alors je supprime l'album sélectionner<br> 
 * en cas de réussite l'album est supprimé de la galerie
 * en cas d'erreur un aperçu de l'album et de son contenu reste disponible
 
 ### Maquette 
 
-![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/galeriePhoto.JPG)
-![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/modifierGalerie.JPG)
-![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/ajoutAlbum.JPG)
+![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/selectionnerAlbum.JPG)
+![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/modifieAlbum.JPG)
+![ Maquettes Galerie Photo](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/creerAlbum.JPG)
 
 
 
