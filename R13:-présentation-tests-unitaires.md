@@ -4,7 +4,7 @@
 Les tests unitaires de Django utilisent le module unittest de la bibliothèque Python standard. 
 Ce module définit les tests selon une approche basée sur des classes dans tous les fichiers dont le nom commence par test , puis de construire automatiquement une suite de tests et d'exécuter cette suite.
  Pour notre projet , nous avons mis en place des tests unitaire  manuels  pour vérifier  la requête  vers l'api répondait correctement.
-et les test automatisés pour rajouter les objets  via 
+et les test automatisés pour rajouter les objets  via different paramètre (get, post ,delete)
 
 
 
