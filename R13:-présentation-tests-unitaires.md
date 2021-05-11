@@ -17,7 +17,7 @@ Grâce à une librairie Unittest installée par défaut dans le Framework Django
 
 Pour l'automatisation de l'API nous avons utilisé le logiciel POSTMAN:
 * Nous avons créer une collection
-* Nous avons crée les différents tests avec différents paramètres Get, Post
+* Nous avons crée les différents tests avec différents paramètres Get, Post. <br/>
 le but ici est lorsque nous lançons la collection (Run collection) que nous puissions de façon automatique lancé tous les tests prévu. 
 
 
