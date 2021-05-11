@@ -34,7 +34,7 @@ Comparé à Angular , ReactJS est beaucoup plus léger et facilite l'apprentissa
 
 ## Architecture frontend 
 
-!![frontend](https://github.com/bricekouetcheu/Les-lionceaux/blob/brice/architecture%20react.PNG)
+![](https://github.com/bricekouetcheu/Les-lionceaux/blob/brice/architecture%20react.PNG)
 
 Description
 le projet frontend est repartie comme suit:
