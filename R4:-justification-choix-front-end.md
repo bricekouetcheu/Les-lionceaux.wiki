@@ -37,8 +37,8 @@ Comparé à Angular , ReactJS est beaucoup plus léger et facilite l'apprentissa
 ![](https://github.com/bricekouetcheu/Les-lionceaux/blob/brice/architecture%20react.PNG)
 
 Description
-le projet frontend est repartie comme suit:
-1.repertoire public qui contient tous les fichiers html et les fichiers de styles
+le projet frontend est repartie comme suit:<br/>
+1. repertoire public qui contient tous les fichiers html et les fichiers de styles
 2. un répertoire src
 * Components qui contiendra évidemment tous les components du projet
 * images dans lequel seront disponibles toutes les images du projet
