@@ -21,11 +21,14 @@ Nous avons utiliser le logiciel ici pour tester l'API et automatiser ces tests
 Pour le test et l'automatisation de l'API:
 * Nous avons créer une collection et dans cette collection nous avons stocker les tests
 * Nous avons écrit des tests sur base de certaines méthodes telles que GET,POST,PUT
-le but ici est lorsque nous lançons la collection (Run collection) que nous puissions de façon automatique lancé tous les tests prévu. 
+le but ici est lorsque nous lançons la collection (Run collection) que nous puissions de façon automatique lancé tous les tests prévu.<br> 
 
 ![](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/cp2.PNG)
-en haut nous avons la zone pour les tests et en bas la zone où est visualisé les résultats des tests
 
+En haut nous avons la zone pour les tests et en bas la zone où est visualisé les résultats des tests en cliquant sur "send" on obtiens le résultat ci-dessous.<br>
+
+![](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/cp3.PNG)
+Nous a le résultat après automatisation nous voyons bien les résultats de différentes requêtes.
 ### end to end
 
 https://crechesite.herokuapp.com/api/blog/,<br/>
