@@ -21,9 +21,10 @@ Nous avons utiliser le logiciel ici pour tester l'API et automatiser ces tests
 Pour le test et l'automatisation de l'API:
 * Nous avons créer une collection et dans cette collection nous avons stocker les tests
 * Nous avons écrit des tests sur base de certaines méthodes telles que GET,POST,PUT
-* Nous avons crée les différents tests avec différents paramètres Get, Post. <br/>
 le but ici est lorsque nous lançons la collection (Run collection) que nous puissions de façon automatique lancé tous les tests prévu. 
 
+![](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/cp2.PNG)
+en haut nous avons la zone pour les tests et en bas la zone où est visualisé les résultats des tests
 
 ### end to end
 
