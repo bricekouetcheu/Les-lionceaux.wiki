@@ -28,7 +28,9 @@ Ainsi :
 
 * pour les reviews app : lorsque nous créons une Pull Request (PR) sur notre repository GitHub, Heroku détecte notre PR et fais un déploiement automatique de notre app pour cette PR.
 * La staging : elle est connecté directement à notre branche master et lorsque celle-ci subit une mise à jour , Heroku déploiera automatiquement une application de staging
-* La production : la finalité de la pipeline, elle est connectée directement à votre branche master et c’est le même chose que pour la staging, Heroku déploiera automatiquement notre application en production
+* La production : la finalité de la pipeline, elle est connectée directement à votre branche master et c’est le même chose que pour la staging, Heroku déploiera automatiquement notre application en production.<br>
+![deploieHeroku](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/deploiement1.JPG) <br><br>
+![deploe2](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/deploiement2.JPG)
  
 
 
