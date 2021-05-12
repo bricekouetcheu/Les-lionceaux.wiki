@@ -13,10 +13,14 @@ et les test automatisés pour rajouter les objets  via different paramètre (get
 Après avoir effectué les tests unitaires, nous avons voulu mesurer la partie du code testé  par la mise en place d’un outil Coverage qui permet de surveiller quelles parties de code testées.
 Grâce à une librairie Unittest installée par défaut dans le Framework Django qui permet de lancer les tests écrits.
 
-### Test Automatisé
+### Test d'integration
+Pour pouvoir réaliser ces tests, nous avons utilisé le logiciel POSTMAN qui est un environnement de développement d'API complet.
+On peut facilement les voir le résultat qu'on attend d'une API cela sous plusieurs formats: Json, Html, XML, text en fonction de notre preference et de comment on souhaiterait utiliser ces données.
+Nous avons utiliser le logiciel ici pour tester l'API et automatiser ces tests
 
-Pour l'automatisation de l'API nous avons utilisé le logiciel POSTMAN:
-* Nous avons créer une collection
+Pour le test et l'automatisation de l'API:
+* Nous avons créer une collection et dans cette collection nous avons stocker les tests
+* Nous avons écrit des tests sur base de certaines méthodes telles que GET,POST,PUT
 * Nous avons crée les différents tests avec différents paramètres Get, Post. <br/>
 le but ici est lorsque nous lançons la collection (Run collection) que nous puissions de façon automatique lancé tous les tests prévu. 
 
