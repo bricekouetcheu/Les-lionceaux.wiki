@@ -38,15 +38,15 @@ Comparé à Angular , ReactJS est beaucoup plus léger et facilite l'apprentissa
 
 Description
 le projet frontend est repartie comme suit:<br/>
-1. repertoire public qui contient tous les fichiers html et les fichiers de styles
+1. repertoire public qui contient tous les fichiers html et les fichiers de styles 
 2. un répertoire src
 * Components qui contiendra évidemment tous les components du projet
-* images dans lequel seront disponibles toutes les images du projet
 * page: dans ce répertoire on créa toutes les pages du projet afin de faciliter la navigation d'une page a l'autre. 
  c'est dans ces pages qu'on appellera les différents components crées
+*action qui contient les fichiers 
 
 
-2. APP.js qui est le fichier racine dans lequel on appellera toutes les pages crées
-3. index.css qui est le fichier racine css dans lequel on appellera les différents fichiers css liés aux components
-4. App.test.js ce répertoire contiendra l'ensemble de nos test unitaires
+3. APP.js qui est le fichier racine dans lequel on appellera toutes les pages crées
+4. index.css qui est le fichier racine css dans lequel on appellera les différents fichiers css liés aux components
+5. App.test.js ce répertoire contiendra l'ensemble de nos test unitaires
 
