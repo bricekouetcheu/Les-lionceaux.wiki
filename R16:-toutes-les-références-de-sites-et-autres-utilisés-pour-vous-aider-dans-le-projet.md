@@ -16,6 +16,7 @@ https://openclassrooms.com/fr/courses/4664381-realisez-une-application-web-avec-
 https://www.ganatan.com/tutorials/django-avec-angular<br>
 https://openclassrooms.com/fr/courses/4425076-decouvrez-le-framework-django<br>
 [https://dev.to/mdrhmn/deploying-react-django-app-using-heroku-2gfa](https://dev.to/mdrhmn/deploying-react-django-app-using-heroku-2gfa)
+[https://alphacoder.xyz/deploy-react-django-app-on-heroku/](https://alphacoder.xyz/deploy-react-django-app-on-heroku/)
 ## Base de données
 https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sqlite
 [https://docs.djangoproject.com/fr/3.2/topics/security/](https://docs.djangoproject.com/fr/3.2/topics/security/)
