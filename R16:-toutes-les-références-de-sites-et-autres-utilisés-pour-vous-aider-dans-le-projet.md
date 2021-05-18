@@ -18,8 +18,8 @@ https://openclassrooms.com/fr/courses/4425076-decouvrez-le-framework-django<br>
 [https://dev.to/mdrhmn/deploying-react-django-app-using-heroku-2gfa](https://dev.to/mdrhmn/deploying-react-django-app-using-heroku-2gfa)<br>
 [https://alphacoder.xyz/deploy-react-django-app-on-heroku/](https://alphacoder.xyz/deploy-react-django-app-on-heroku/)<br/>
 ## Base de données
-https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sqlite
-[https://docs.djangoproject.com/fr/3.2/topics/security/](https://docs.djangoproject.com/fr/3.2/topics/security/)
+https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sqlite<br/>
+[https://docs.djangoproject.com/fr/3.2/topics/security/](https://docs.djangoproject.com/fr/3.2/topics/security/)<br/>
 
 ## Api
 
@@ -36,3 +36,8 @@ https://python.doctor/page-database-data-base-donnees-query-sql-mysql-postgre-sq
 ## US
 
 https://www.all4test.fr/blog-du-testeur/criteres-dacceptation-objectifs-formats-best-practice/#:~:text=%20Principaux%20objectifs%20des%20critères%20d’acceptation%20%201,communication.%20Les%20critères%20d’acceptation%20synchronisent%20les...%20More
+
+
+## Securité
+https://www.intruder.io/?utm_source=referral&utm_campaign=geekflare_online_scan_website_security_vulnerabilities<br/>
+https://help.intruder.io/en/articles/2367044-aws-integration<br/>
