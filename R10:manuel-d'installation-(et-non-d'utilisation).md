@@ -7,6 +7,6 @@ La mise en place de l'application commence par la création d'un environnement d
 
 ## Organisation de travail 
 
-Notre méthode nécessite de créer deux applications séparément d'abord l'application Django (views.py) et les urls (urls.py) et ensuite React (npm run build).<br>
+Notre méthode nécessite de créer deux applications séparément d'abord l'application Django (views.py) et les urls (urls.py) et ensuite React (npm run build).<br> 
 
 **Voir technologies utilisées** ([outils utilisés](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R18:--fonctionnement-du-groupe,---outils-utilis%C3%A9s#outils))
