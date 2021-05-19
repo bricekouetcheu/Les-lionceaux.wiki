@@ -22,7 +22,7 @@ Notre méthode nécessite de créer deux applications séparément d'abord l'app
 **pip install -r requirements.txt**
  - création d'un nouveau projet Django nommé crechesite <br>
  - création d'une application django  appelé crecheapp <br>
- ensuite exécuter des migrations et démarrer le serveur.
+ ensuite exécuter des migrations et démarrer le serveur.<br>
  
-voir architecture backend (
+**Voir architecture backend** ([backend-architecture](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R3:-justification-choix-back-end#architecture-backend-41a
 
