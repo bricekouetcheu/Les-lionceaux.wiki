@@ -32,5 +32,10 @@ Notre méthode nécessite de créer deux applications séparément d'abord l'app
 ainsi que les en- têtes Django CORS .<br>
 
 En plus du framework Django REST puissante et flexible pour la création d'API Web, Django CORS Headers est une application Django permettant de gérer les en-têtes de serveur requis pour le partage de ressources cross-origin (CORS) .<br>
+Django exporte les API REST à l'aide de Django REST Framework et interagit avec la DB à l'aide de Django Model.<br>
+Après l'installation des dépendances requises,  nous  avons  ajouté rest_framework et corsheaders à la liste des applications installées( voir le fichier backend/settings.py) et   tout en adaptant les sections INSTALLED_APPS et en MIDDLEWARE en conséquence. <br>
+
+ voir API(
+
 
 
