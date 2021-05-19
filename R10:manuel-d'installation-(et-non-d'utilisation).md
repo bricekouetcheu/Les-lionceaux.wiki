@@ -37,10 +37,18 @@ Django exporte les API REST à l'aide de Django REST Framework et interagit avec
 Après l'installation des dépendances requises,  nous  avons  ajouté rest_framework et corsheaders à la liste des applications installées( voir le fichier backend/crechesite/crechesite/settings.py) et   tout en adaptant les sections INSTALLED_APPS et en MIDDLEWARE en conséquence. <br>
 - Création de sérialiseurs pour le modèle et les vues Django <br>
  Nous avons implémenté les sérialiseurs pour convertir les instances de modèle en JSON afin que le frontend puisse fonctionner facilement avec les données reçues, ce qui nécessite l'importation des sérialiseurs et la définition serializers.ModelSerializer comme  paramètre de classe de modèle (voir backend/crechesite/crecheapp/serializer.py). <br>
-- Mise à jours le backend/urls.py
+- Mise à jours le backend/crechesite/crechesite/urls.py <br>
+nous sert de routeur pour effectuer les requêtes : crecheapp/api/id <br>
 
  voir API([API-documentation ](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R9-:--API))
 
 ### Frontend
+
+1. Création d'une nouvelle application React <br>
+Après l'installation de Node.js, vous pouvez démarrer rapidement la création de votre première application React dans un répertoire Frontend  à l'aide des commande suivante : <br>
+
+npx create-react-app frontend
+npm start
+
 
 
