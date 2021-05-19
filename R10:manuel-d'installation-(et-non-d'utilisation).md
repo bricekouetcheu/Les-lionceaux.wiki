@@ -57,7 +57,11 @@ voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetch
 
 3. Connecter Django à React
 
-Pour effectuer les requêtes aux points de terminaison de l'API sur le serveur Django, nous aurons besoin d'installer une bibliothèque JavaScript appelée **Axios**
+Pour effectuer les requêtes aux points de terminaison de l'API sur le serveur Django, nous aurons besoin d'installer une bibliothèque JavaScript appelée **Axios**<br>
+Axios est un client HTTP populaire basé sur la promesse, doté d'une API facile à utiliser et pouvant être utilisé à la fois dans le navigateur et Node.js <br>
+Nous allons installer Axios : **npm install axios**  et vérifier  dans le package json si l'installation réussie et ensuite 
+nous procéderons à  la  configuration d'un proxy dans le  dossier services/blog.service.js <br>
+Le proxy aidera à tunneliser les requêtes API vers http: https://crechesite.herokuapp.com/api/ où l'application Django les gérera, afin que nous puissions simplifier l'écriture des requêtes.<br>
 
 
 
