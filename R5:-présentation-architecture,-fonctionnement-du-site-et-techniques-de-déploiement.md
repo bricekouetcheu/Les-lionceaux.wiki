@@ -30,7 +30,11 @@ Ainsi :
 * La staging : elle est connecté directement à notre branche master et lorsque celle-ci subit une mise à jour , Heroku déploiera automatiquement une application de staging
 * La production : la finalité de la pipeline, elle est connectée directement à votre branche master et c’est le même chose que pour la staging, Heroku déploiera automatiquement notre application en production.<br>
 ![deploieHeroku](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/deploiement1.JPG) <br><br>
-![deploe2](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/deploiement2.JPG)
+![deploe2](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/deploiement2.JPG) <br><br>
+
+Actuellement, notre code source est hébergé  sur github (**frontend, backend**), nous utilisons le système CID de heroku pour faire le déploiement.<br><br>le stockage de donné est fait par postgres qui est hébergé sur **amazon**portant le nom de **service RDS**. les images sont stocké également via le **service S3 d’amazone.**
+
+
 
 
  
