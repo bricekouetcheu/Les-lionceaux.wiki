@@ -7,7 +7,24 @@ Le template est un fichier HTML récupéré par la vue et envoyé au visiteur av
 
 ![MVT](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/Capture5.PNG)
 
-# Techniques de déploiement
+# Techniques de déploiement <br><br>
+comparatif  Heroku VS VPS <br><br>
+**Heroku :**<br>
+
+* Cloud "géré" (environnement déjà configuré)
+* Exécute des instances AWS
+* Polyvalent (exécute n'importe  application)
+* Propriété de Salesforce
+* De nombreux modules complémentaires
+* Très évolutif
+* Déploiement facile ( git push heroku master)
+<br><br>
+**VPS :** <br>
+* Hébergement partagé
+* Nous devons installer nous-même l'environnement
+* Très difficile de garder les gemmes / rubis / rails à jour
+* Coûte plus que Heroku
+* Si quelqu'un d'autre cause des problèmes sur le serveur, notre application est également touchée.<br><br>
 
 Pour notre projet côté Backend nous avons utiliser Heroku qui est une entreprise créant des logiciels pour serveur qui permettent le déploiement d'applications web.
 
@@ -15,7 +32,7 @@ il offre deux technique de déploiement
 * HEROKU CLI
 * GITHUB
 
-pour notre projet, nous avons créer une application dans Heroku qui correspond à l'application que nous souhaitions déployer par la suite nous avons eu besoin des pipeline ce qui nous a permis de définir la façon dont nous devrions déployer notre application.
+Pour notre projet, nous avons créer une application dans Heroku qui correspond à l'application que nous souhaitions déployer par la suite nous avons eu besoin des pipeline ce qui nous a permis de définir la façon dont nous devrions déployer notre application.
 
 cependant, notre pipeline est composé de trois étapes:<br>
 
