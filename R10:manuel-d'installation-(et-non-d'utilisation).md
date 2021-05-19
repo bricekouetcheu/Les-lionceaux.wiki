@@ -70,7 +70,15 @@ Vous pouvez vérifier si tout fonctionne en exécutant simultanément React et D
 
 Voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R4:-justification-choix-front-end))
 
+### DB et stockage de fichiers 
+- configuration d'un compte AWS 
+- création d'une base de donnée Postgrésql sur le cloud AWS Amazon via le service RDS.<br>
+- Mise à jours de notre fichier settings et lancer les commandes de migrations. <br>
+- Migration de la base de données SQLITe vers PostgresQL <br>
+- création d'un serveur de stockage de fichiers et images via le service S3 sur AWS Amazon<br>
+- Mise à jour du fichier crechesite/storage_backend.py <br>
 
+ 
 ### Déploiement 
 voir technique de déploiement [déploiement Héroku](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R5:-pr%C3%A9sentation-architecture,-fonctionnement-du-site-et-techniques-de-d%C3%A9ploiement#techniques-de-d%C3%A9ploiement)
 
