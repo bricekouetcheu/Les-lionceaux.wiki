@@ -11,6 +11,7 @@ https://www.youtube.com/watch?v=D3oivlcoEvw<br>
 https://easypartner.fr/blog/que-choisir-entre-react-ou-angular/<br>
 https://waytolearnx.com/2019/03/difference-entre-angular-et-react.html<br>
 https://openclassrooms.com/fr/courses/4664381-realisez-une-application-web-avec-react-js
+https://www.digitalocean.com/community/tutorials/react-axios-react
 
 ## Backend
 https://www.ganatan.com/tutorials/django-avec-angular<br>
