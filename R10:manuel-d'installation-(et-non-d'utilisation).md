@@ -80,6 +80,8 @@ Voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetch
 
  
 ### Déploiement 
+ 
+ To do ( voir joel)
 voir technique de déploiement [déploiement Héroku](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R5:-pr%C3%A9sentation-architecture,-fonctionnement-du-site-et-techniques-de-d%C3%A9ploiement#techniques-de-d%C3%A9ploiement)
 
 
