@@ -16,3 +16,5 @@ Nous avons choisi d'héberger les données sur le cloud Amazon  pour éviter le 
 En plus de la sécurité de l’application qu’offre AWS, il propose  également une infrastructure sécurisée et fiable.
 
 Pour accéder aux données personnelles des utilisateurs, nous avons mis en place un système d’authentification. Grâce à AWS les mots de passe seront automatiquement chiffré et respecte les exigences de complexité des mots de passes.
+###  Rapport test sécurité du site
+
