@@ -43,7 +43,7 @@ le projet frontend est repartie comme suit:<br/>
 * Components qui contiendra évidemment tous les components du projet
 * page: dans ce répertoire on créa toutes les pages du projet afin de faciliter la navigation d'une page a l'autre. 
  c'est dans ces pages qu'on appellera les différents components crées
-*action qui contient les fichiers 
+*service: qui contient les fonctions d'appel a l'API
 
 
 3. APP.js qui est le fichier racine dans lequel on appellera toutes les pages crées
