@@ -9,7 +9,7 @@ Le template est un fichier HTML récupéré par la vue et envoyé au visiteur av
 
 # Techniques de déploiement
 
-Pour notre projet nous avons utiliser Heroku qui est une entreprise créant des logiciels pour serveur qui permettent le déploiement d'applications web.
+Pour notre projet côté Backend nous avons utiliser Heroku qui est une entreprise créant des logiciels pour serveur qui permettent le déploiement d'applications web.
 
 il offre deux technique de déploiement 
 * HEROKU CLI
@@ -23,7 +23,7 @@ cependant, notre pipeline est composé de trois étapes:<br>
 * La staging
 * La production
 
-et etant donné que notre code est sur notre github, nous avons autoriser Heroku à se connecter à notre repositories.
+et étant donné que notre code est sur notre github, nous avons autoriser Heroku à se connecter à notre repositories.
 Ainsi :
 
 * pour les reviews app : lorsque nous créons une Pull Request (PR) sur notre repository GitHub, Heroku détecte notre PR et fais un déploiement automatique de notre app pour cette PR.
@@ -31,6 +31,8 @@ Ainsi :
 * La production : la finalité de la pipeline, elle est connectée directement à votre branche master et c’est le même chose que pour la staging, Heroku déploiera automatiquement notre application en production.<br>
 ![deploieHeroku](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/deploiement1.JPG) <br><br>
 ![deploe2](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/deploiement2.JPG)
+
+
  
 
 
