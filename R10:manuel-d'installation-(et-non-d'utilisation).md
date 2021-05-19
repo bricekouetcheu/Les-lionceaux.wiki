@@ -81,11 +81,17 @@ Voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetch
  
 ### Déploiement 
  
- To do ( voir joel)
-voir technique de déploiement [déploiement Héroku](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R5:-pr%C3%A9sentation-architecture,-fonctionnement-du-site-et-techniques-de-d%C3%A9ploiement#techniques-de-d%C3%A9ploiement)
+
+Voir technique de déploiement [déploiement Héroku](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R5:-pr%C3%A9sentation-architecture,-fonctionnement-du-site-et-techniques-de-d%C3%A9ploiement#techniques-de-d%C3%A9ploiement)
 
 
 ## Architecture du site
- To do Joel 
+![architecture deploiements](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/architectureProjet2.png)
 
+**RDS AWS**: Relational Database Service (ou Amazon RDS ) est un service de base de données relationnelle distribué par Amazon Web Services (AWS). Il s'agit d'un service Web fonctionnant «dans le cloud» conçu pour simplifier la configuration, le fonctionnement et la mise à l'échelle d'une base de données relationnelle. <br><br>
+**DRF** : Django REST framework qui est une boite à outils puissante et flexible qui nous facilite la création d'application web API  <br><br>
+**Axios** :Composant react utilisé pour les rappel de fonction enfant, elle permet le rendu des requêtes asynchrones.<br><br>
+**Heroku** :Plateforme en tant que service (PaaS) qui permet de créer, d'exécuter et d'exploiter des applications entièrement dans le clou. <br><br>
+**S3 AWS**: Simple Storage Service ,service de stockage d'objet offrant une évolutivité, une disponibilité des données, une sécurité et des performances de pointe.<br><br>
+**Netlify** : services d'hébergement et de cloud computing qui fait de la CI / CD.
 
