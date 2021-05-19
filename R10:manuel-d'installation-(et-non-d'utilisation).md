@@ -71,11 +71,11 @@ Vous pouvez vérifier si tout fonctionne en exécutant simultanément React et D
 Voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R4:-justification-choix-front-end))
 
 ### DB et stockage de fichiers 
-- configuration d'un compte AWS 
-- création d'une base de donnée Postgrésql sur le cloud AWS Amazon via le service RDS.<br>
+- Configuration d'un compte AWS 
+- Création d'une base de donnée Postgrésql sur le cloud AWS Amazon via le service RDS.<br>
 - Mise à jours de notre fichier settings et lancer les commandes de migrations. <br>
 - Migration de la base de données SQLITe vers PostgresQL <br>
-- création d'un serveur de stockage de fichiers et images via le service S3 sur AWS Amazon<br>
+- Création d'un serveur de stockage de fichiers et images via le service S3 sur AWS Amazon<br>
 - Mise à jour du fichier crechesite/storage_backend.py <br>
 
  
