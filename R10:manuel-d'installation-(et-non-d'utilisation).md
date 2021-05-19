@@ -85,8 +85,10 @@ Voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetch
 Voir technique de déploiement [déploiement Héroku](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R5:-pr%C3%A9sentation-architecture,-fonctionnement-du-site-et-techniques-de-d%C3%A9ploiement#techniques-de-d%C3%A9ploiement)
 
 
-## Architecture du site
+ ## Architecture du site
 ![architecture deploiements](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/architectureProjet2.png)
+
+ ### Résumé  du fonctionnement du site
 
 **RDS AWS**: Relational Database Service (ou Amazon RDS ) est un service de base de données relationnelle distribué par Amazon Web Services (AWS). Il s'agit d'un service Web fonctionnant «dans le cloud» conçu pour simplifier la configuration, le fonctionnement et la mise à l'échelle d'une base de données relationnelle. <br><br>
 **DRF** : Django REST framework qui est une boite à outils puissante et flexible qui nous facilite la création d'application web API  <br><br>
