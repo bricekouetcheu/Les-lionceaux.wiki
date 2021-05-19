@@ -50,7 +50,9 @@ Après l'installation de Node.js, vous pouvez démarrer rapidement la création 
 **npx create-react-app frontend** <br>
 **npm start** <br>
 
-voir architecture (
+voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R4:-justification-choix-front-end))
 
+2 Développement l'application React 
+ mise en place des dépendances nécessaires (voir librairies)
 
 
