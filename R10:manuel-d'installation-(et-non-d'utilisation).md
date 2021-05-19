@@ -27,7 +27,7 @@ Notre méthode nécessite de créer deux applications séparément d'abord l'app
  
 **Voir architecture backend** ([backend-architecture](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R3:-justification-choix-back-end#architecture-backend-41a))
 
-2 . Configuration API
+2. Configuration API
 - mise  à jour  de la section  INSTALLED_APPS dans le fichier backend/settings.py
 - Pour permettre les opérations API CRUD entre le frontend et le backend, nous devons utiliser le Framework Django REST 
 ainsi que les en- têtes Django CORS .<br>
@@ -52,7 +52,12 @@ Après l'installation de Node.js, vous pouvez démarrer rapidement la création 
 
 voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R4:-justification-choix-front-end))
 
-2 Développement l'application React 
- mise en place des dépendances nécessaires (voir librairies)
+2. Développement l'application React 
+ mise en place des dépendances nécessaires (voir [outils utilisés](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R18:--fonctionnement-du-groupe,---outils-utilis%C3%A9s#outils))
+
+3. Connecter Django à React
+
+Pour effectuer les requêtes aux points de terminaison de l'API sur le serveur Django, nous aurons besoin d'installer une bibliothèque JavaScript appelée **Axios**
+
 
 
