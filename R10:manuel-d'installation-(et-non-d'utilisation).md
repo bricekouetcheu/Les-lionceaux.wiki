@@ -13,6 +13,7 @@ Notre méthode nécessite de créer deux applications séparément d'abord l'app
 
 ## condition préalable
 
+### Backend 
 1. Installation et configuration du backend <br> 
  - création d'un répertoire  backend qui contiendra notre application django <br> 
  - mise en place  et activation d'un environnement virtuel : <br>
@@ -33,9 +34,13 @@ ainsi que les en- têtes Django CORS .<br>
 
 En plus du framework Django REST puissante et flexible pour la création d'API Web, Django CORS Headers est une application Django permettant de gérer les en-têtes de serveur requis pour le partage de ressources cross-origin (CORS) .<br>
 Django exporte les API REST à l'aide de Django REST Framework et interagit avec la DB à l'aide de Django Model.<br>
-Après l'installation des dépendances requises,  nous  avons  ajouté rest_framework et corsheaders à la liste des applications installées( voir le fichier backend/settings.py) et   tout en adaptant les sections INSTALLED_APPS et en MIDDLEWARE en conséquence. <br>
+Après l'installation des dépendances requises,  nous  avons  ajouté rest_framework et corsheaders à la liste des applications installées( voir le fichier backend/crechesite/crechesite/settings.py) et   tout en adaptant les sections INSTALLED_APPS et en MIDDLEWARE en conséquence. <br>
+- Création de sérialiseurs pour le modèle et les vues Django <br>
+ Nous avons implémenté les sérialiseurs pour convertir les instances de modèle en JSON afin que le frontend puisse fonctionner facilement avec les données reçues, ce qui nécessite l'importation des sérialiseurs et la définition serializers.ModelSerializer comme  paramètre de classe de modèle (voir backend/crechesite/crecheapp/serializer.py). <br>
+- Mise à jours le backend/urls.py
 
  voir API([API-documentation ](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R9-:--API))
 
+### Frontend
 
 
