@@ -24,5 +24,13 @@ Notre méthode nécessite de créer deux applications séparément d'abord l'app
  - création d'une application django  appelé crecheapp <br>
  ensuite exécuter des migrations et démarrer le serveur.<br>
  
-**Voir architecture backend** ([backend-architecture](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R3:-justification-choix-back-end#architecture-backend-41a
+**Voir architecture backend** ([backend-architecture](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R3:-justification-choix-back-end#architecture-backend-41a))
+
+2 . Configuration API
+- mise  à jour  de la section  INSTALLED_APPS dans le fichier backend/settings.py
+- Pour permettre les opérations API CRUD entre le frontend et le backend, nous devons utiliser le Framework Django REST 
+ainsi que les en- têtes Django CORS .<br>
+
+En plus du framework Django REST puissante et flexible pour la création d'API Web, Django CORS Headers est une application Django permettant de gérer les en-têtes de serveur requis pour le partage de ressources cross-origin (CORS) .<br>
+
 
