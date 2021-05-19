@@ -76,7 +76,7 @@ Voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetch
 - Mise à jours de notre fichier settings et lancer les commandes de migrations. <br>
 - Migration de la base de données SQLITe vers PostgresQL <br>
 - Création d'un serveur de stockage de fichiers et images via le service S3 sur AWS Amazon<br>
-- Mise à jour du fichier crechesite/storage_backend.py et installation des librairies nécessaires <br>
+- Mise à jour du fichier crechesite/storage_backend.py et installation des librairies nécessaires ([outils utilisés](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R18:--fonctionnement-du-groupe,---outils-utilis%C3%A9s#outils))<br>
 
  
 ### Déploiement 
