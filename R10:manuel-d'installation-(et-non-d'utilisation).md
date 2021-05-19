@@ -50,7 +50,6 @@ Après l'installation de Node.js, vous pouvez démarrer rapidement la création 
 **npx create-react-app frontend** <br>
 **npm start** <br>
 
-voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R4:-justification-choix-front-end))
 
 2. Développement l'application React 
  mise en place des dépendances nécessaires (voir [outils utilisés](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R18:--fonctionnement-du-groupe,---outils-utilis%C3%A9s#outils))
@@ -62,6 +61,16 @@ Axios est un client HTTP populaire basé sur la promesse, doté d'une API facile
 Nous allons installer Axios : **npm install axios**  et vérifier  dans le package json si l'installation réussie et ensuite 
 nous procéderons à  la  configuration d'un proxy dans le  dossier services/blog.service.js <br>
 Le proxy aidera à tunneliser les requêtes API vers http: https://crechesite.herokuapp.com/api/ où l'application Django les gérera, afin que nous puissions simplifier l'écriture des requêtes.<br>
+
+4. Testez l'application Web
+
+Vous pouvez vérifier si tout fonctionne en exécutant simultanément React et Django<br>
+**npm start** <br>
+**python manage.py runserver** <br>
+
+Voir arborescence des fichiers ([Frontend React](https://github.com/bricekouetcheu/Les-lionceaux/wiki/R4:-justification-choix-front-end))
+
+
 
 
 
