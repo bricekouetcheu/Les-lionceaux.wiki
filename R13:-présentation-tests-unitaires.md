@@ -28,7 +28,7 @@ le but ici est lorsque nous lançons la collection (Run collection) que nous pui
 En haut nous avons la zone pour les tests et en bas la zone où est visualisé les résultats des tests en cliquant sur "send" on obtiens le résultat ci-dessous.<br>
 
 ![](https://github.com/bricekouetcheu/Les-lionceaux/blob/aurelle/cp3.PNG)
-Nous a le résultat après automatisation nous voyons bien les résultats de différentes requêtes.
+Nous avons le résultat après automatisation nous voyons bien les résultats de différentes requêtes.
 ### end to end
 
 https://crechesite.herokuapp.com/api/blog/,<br/>
