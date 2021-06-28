@@ -307,7 +307,7 @@ DELETE/galerie/{id}​/
 * npm i -s react-router-dom
 * npm i -s node-sass
 =============================================================================================================================
-## Mise à jours
+## Update
 ============================================================================================================================
 
 
@@ -355,3 +355,4 @@ ALORS:  le formulaire s’ouvre  et je peux cliquer sur le bouton “supprimer�
 ET : notification pop-up contenant le message " l'événement supprimé ”   <br>
 
 ### Maquette 
+
