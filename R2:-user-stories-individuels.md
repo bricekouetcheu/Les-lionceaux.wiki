@@ -306,3 +306,52 @@ DELETE/galerie/{id}​/
 * npm i -s react-router
 * npm i -s react-router-dom
 * npm i -s node-sass
+=============================================================================================================================
+## Mise à jours
+============================================================================================================================
+
+
+## Titre : Gestion de l’Agenda
+
+**Description :** <br>
+En tant que directrice, j’aimerais gérer un agenda afin de planifier les activités futures. <br>
+
+**Règles métiers :**  <br>
+Implémentation d’une page Agenda  qui sera accessible depuis la page d’accueil . <br> 
+Pour éditer  les informations dans l’agenda,un formulaire s’ouvrira pour permettre d’ajouter,  modifier ou sauvegarder  les activités. <br> 
+
+**Prérequis :**  <br>
+Mise en place de la base de données  <br>
+Disponibilité de la page d'accueil <br>
+ 
+**Critère d’acceptation 1:**  <br>
+ETANT DONNÉ : que je souhaite ajouter une nouvelle activité dans l’agenda <br>
+QUAND : j’ appuie sur le bouton “ajout activité” <br>
+ALORS:  S’ouvre un formulaire qui me permet d’ajouter les informations comme date , heure, titre description  et catégorie(petit & grand) <br>
+
+**Critère d’acceptation 2 :**  <br>
+ETANT DONNÉ : que je souhaite  enregistrer/modifier une nouvelle activité  <br>
+QUAND : tous les champs du formulaire sont correctement rempli <br>
+ET :la plage horaire de cette activité est disponible pour la même catégorie d’enfant  <br>
+ALORS : je peux cliquer  sur  “sauvegarder” <br>
+ET : notification pop-up avec comme message "nouvelle activité enregistrée"  <br>  
+
+**Critère d’acceptation 3 :**  <br>
+ETANT DONNÉ : que je souhaite  enregistrer/modifier une nouvelle activité  <br>
+QUAND : tous les champs du formulaire sont correctement rempli  <br>
+ET :la plage horaire de cette activité est déjà réservée par la même catégorie d’enfant  <br>
+ET : notification pop-up contenant le message "opération impossible! cette plage horaire est déjà réservée par le même groupe"  <br>
+
+**Critère d'acceptation 4:**  <br>
+ETANT DONNÉ: que je souhaite modifier une activité dans l’agenda  <br>
+QUAND: je sélectionne l’activité se trouvant dans l’agenda  <br>
+ALORS:  le formulaire s’ouvre   <br>
+ET : après modification du formulaire , je clique sur  “sauvegarder”  <br>
+
+**Critère d'acceptation 5:**  <br>
+ETANT DONNÉ: que je souhaite supprimer une activité dans l’agenda. <br>
+QUAND: je clique sur l’activité se trouvant dans l’agenda. <br>
+ALORS:  le formulaire s’ouvre  et je peux cliquer sur le bouton “supprimer” pour supprimer  <br>
+ET : notification pop-up contenant le message " l'événement supprimé ”   <br>
+
+### Maquette 
