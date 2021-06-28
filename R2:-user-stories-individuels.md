@@ -1,5 +1,4 @@
 # Description des Users Stories<br>
-
 Générale :
  
 ### Aurelle Awountsa
@@ -355,4 +354,6 @@ ALORS:  le formulaire s’ouvre  et je peux cliquer sur le bouton “supprimer�
 ET : notification pop-up contenant le message " l'événement supprimé ”   <br>
 
 ### Maquette 
-
+![maquette agenda](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/Agenda.JPG)<br>
+![maquette agenda 1](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/Agenda1.png)<br>
+![maquette agenda 2](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/Agenda2.png)
