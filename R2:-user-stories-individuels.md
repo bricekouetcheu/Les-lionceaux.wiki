@@ -357,3 +357,42 @@ ET : notification pop-up contenant le message " l'événement supprimé ”   <b
 ![maquette agenda](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/Agenda.png)<br>
 ![maquette agenda 1](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/Agenda1.png)<br>
 ![maquette agenda 2](https://github.com/bricekouetcheu/Les-lionceaux/blob/nadia/maquettes/Agenda2.png)<br>
+
+
+***
+## Joel Yepgang
+
+
+
+## Titre : gérer l’activité des enfants
+
+**Description :** <br>
+En tant qu’accueillante , j’aimerais me connecter afin de mettre à jour la fiche hebdomadaires des enfants(US10)
+
+**Règles métiers :**  <br>
+ Depuis la page d’accueil , lorsque je me connecte à mon espace accueillante, je dois pouvoir visualiser les activités déjà réaliser en fonction du  jour, la date et l’heure, par les groupes (grands ou  petits). Quand je clique sur le bouton ajouter, . je dois pouvoir éditer des remarques et/ou remplir la fiche hebdomadaire des enfants et aussi modifier ou supprimer une activité.
+	
+**Prérequis :**  <br>
+Disponibilité  de la base de données
+Disponibilité de la page d'accueil <br>
+
+**Critère d'acceptation 1:**  <br>
+ETANT DONNEE : que je souhaite ajouter une nouvelle activité hebdomadaire
+QUAND : l’accueillante appuie sur le bouton valider du formulaire d’ajout
+ALORS: Ajout de la nouvelle activité
+ET : notification pop-up avec comme message "nouvelle activité hebdomadaire enregistrée" <br>
+
+**Critère d'acceptation 2:**  <br>
+ETANT DONNEE : que je souhaite modifier ou supprimer une activité déjà encodée
+QUAND : je sélectionne une activité à "modifier" ou à supprimer
+ALORS  je peux effectuer une modification et/ou la supprimer:  . 
+
+en cas de réussite , notification pop-up contenant le message "opération réussite! 
+En cas d’erreur « notification pop-up contant le message « Veuillez vérifier votre encodage » <br>
+### Maquette <br>
+![accueillante connexion](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/Accueillante%20connexion.JPG) <br>
+![ajout activité](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/ajoutActivit%C3%A9.JPG) <br>
+![modifcation activité](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/supprimerModifierActivit%C3%A9.JPG)
+
+
+
