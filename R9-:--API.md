@@ -45,34 +45,46 @@ de tester et générer automatiquement la documentation OpenAPI
 
 **blog** 
 
-"http://127.0.0.1:8001/api/blog/"
+"blog": "http://crechesite.herokuapp.com/api/blog/",
 
 **galerie** 
 
 Permet d'afficher la galerie photo des activités de la crèche 
-"http://127.0.0.1:8001/api/galerie/"
+
+"galerie": "http://crechesite.herokuapp.com/api/galerie/",
 
 **utilisateur**
  
 Concerne tout les utilisateurs susceptible de se connecter
-"http://127.0.0.1:8001/api/utilisateur/",
+
+"utilisateur": "http://crechesite.herokuapp.com/api/utilisateur/",
  
-**parent**
-
-Permet d'afficher les parents inscrits à la crèche 
- "http://127.0.0.1:8001/api/parent/",
-
 **enfant**
 
 Permet d'afficher les enfants inscrits à la crèche 
-     "http://127.0.0.1:8001/api/enfant/",
+
+"enfant": "http://crechesite.herokuapp.com/api/enfant/"
 
 **groupe**
 
 Permet d'afficher les deux groupes auxquels l'enfant appartient à la crèche 
-     "http://127.0.0.1:8001/api/groupe/",
+
+"groupe": "http://crechesite.herokuapp.com/api/groupe/",
 
 **album**
 
 Permet d'afficher les différents Albums photos se trouvant dans galérie .
-    "http://127.0.0.1:8001/api/album/"
+
+"album": "http://crechesite.herokuapp.com/api/album/",
+
+**activité**
+
+Permet d'afficher les différents programmes de la crèche .
+
+"activité": "http://crechesite.herokuapp.com/api/activite/",
+
+**agenda**
+
+Permet d'afficher les différentes dates des activités des enfants en fonctions des groupes.
+ 
+"agenda": "http://crechesite.herokuapp.com/api/agenda/",
