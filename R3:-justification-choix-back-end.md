@@ -13,10 +13,7 @@ Nous l’avons également choisi pour sa popularité ce qui nous garantit un sup
  
 
 
-![structure](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/structure%20Backend.JPG)<br><br>
-![procfile](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/profile.JPG)
-<br><br>
-
+![structure](https://github.com/bricekouetcheu/Les-lionceaux/blob/joel/maquettes/structure%20Backend.JPG)<br>
 l'architecture suivante est constituer d'un répertoire backend dans lequel, nous avons créer notre projet **crechesite** à l'intérieur se trouve notre  application **crecheapp**.<br>
 Dans le même répertoire "Backend",  à l'intérieur se trouve deux fichier : <br>
 * requirements  : pour les installables ou packages nécessaires pour faire tourner le projet .
