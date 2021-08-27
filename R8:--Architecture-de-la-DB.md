@@ -15,5 +15,7 @@ Pour la base de donnée, nous avons créer plusieurs tables à savoir:<br>
 * La table 'Galerie' qui contient les différents Album contenant des images. 
 * La table 'Album' qui contient les différentes images de la creche. 
 * La table 'Blog' qui contient les différentes articles éditer par la Directrice.
-* La table 'Activité' qui contient l'ensemble des programmes de la crèche
+* La table 'Activité' qui contient l'ensemble des programmes de la crèche,qui est liée: <br>
+   * A la table 'Groupe' par une clé étrangère 'id_Groupe'
+
 * La table 'Agenda' les dates des activités des enfants en fonction des groupes auxquels ils appartiennent.
